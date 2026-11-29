@@ -1,31 +1,26 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,138.68.60.8,8080,138.68.60.8:8080,Elite,155,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,225,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,167.99.8.113,8020,167.99.8.113:8020,Elite,255,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,34.43.46.91,80,34.43.46.91:80,Elite,406,US,United States,Mountain View,Google LLC,34.96.25.91
-http,34.43.46.91,443,34.43.46.91:443,Elite,528,??,Unknown,-,-,34.143.61.41
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,629,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,659,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,144.124.251.24,10443,144.124.251.24:10443,Elite,676,NL,The Netherlands,Amsterdam,Servers Tech Fzco,144.124.251.24
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,701,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,172.235.116.78,8118,172.235.116.78:8118,Elite,735,BR,Brazil,São Paulo,"Akamai Technologies, Inc.",172.235.116.78
-http,65.109.184.151,8443,65.109.184.151:8443,Elite,752,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
-http,193.233.90.71,40000,193.233.90.71:40000,Elite,829,RU,Russia,St Petersburg,Aeza Group LLC,193.233.90.71
-http,154.92.133.66,8080,154.92.133.66:8080,Elite,863,JP,Japan,Tokyo,Stacks Inc,156.59.16.4
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,897,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,907,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,4.144.146.21,80,4.144.146.21:80,Elite,983,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1103,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,1171,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,81.168.119.85,5443,81.168.119.85:5443,Elite,1233,GB,United Kingdom,Maidenhead,Iomart Cloud Services Limited,81.168.119.85
-http,103.82.20.76,8080,103.82.20.76:8080,Elite,1310,VN,Vietnam,Dich Vong,INETACADEMY,171.241.4.165
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1314,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
-http,43.161.205.36,80,43.161.205.36:80,Elite,1338,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1361,??,Unknown,-,-,102.244.78.57
-http,42.112.14.230,2030,42.112.14.230:2030,Elite,1741,VN,Vietnam,Hanoi,Vietnam Internet Network Information Center,171.253.91.148
-http,177.234.217.45,999,177.234.217.45:999,Elite,1758,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
-http,202.21.124.132,1011,202.21.124.132:1011,Elite,2040,MN,Mongolia,Ulan Bator,Mobinet LLC,202.21.124.129
-http,210.8.69.103,808,210.8.69.103:808,Elite,2148,AU,Australia,Sydney,AAPT Limited,210.8.69.103
-http,58.69.124.137,8080,58.69.124.137:8080,Elite,2186,PH,Philippines,Antipolo City,Philippine Long Distance Telephone Co.,58.69.124.137
-http,45.158.169.36,8443,45.158.169.36:8443,Elite,2426,LV,Latvia,Riga,CGI GLOBAL LIMITED,45.158.169.36
-http,185.89.156.2,44224,185.89.156.2:44224,Elite,2489,AL,Albania,Elbasan,ATU,185.89.156.2
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,61,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,215,US,United States,Mountain View,Google LLC,34.143.61.41
+http,192.220.34.66,443,192.220.34.66:443,Elite,397,US,United States,Los Angeles,"NTT America, Inc.",192.220.34.66
+http,187.243.251.66,999,187.243.251.66:999,Elite,477,MX,Mexico,Ahome,"Mega Cable, S.A. de C.V.",187.243.251.66
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,480,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,65.109.184.151,8443,65.109.184.151:8443,Elite,558,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
+http,193.233.90.71,40000,193.233.90.71:40000,Elite,641,RU,Russia,St Petersburg,Aeza Group LLC,193.233.90.71
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,779,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,1014,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
+http,187.245.220.100,999,187.245.220.100:999,Elite,1075,MX,Mexico,Monterrey,"Mega Cable, S.A. de C.V.",187.245.220.99
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1083,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,154.92.133.66,8080,154.92.133.66:8080,Elite,1119,JP,Japan,Tokyo,Stacks Inc,156.59.16.4
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1136,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
+http,4.144.146.21,80,4.144.146.21:80,Elite,1144,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1159,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1194,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1204,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1207,??,Unknown,-,-,102.244.78.57
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1264,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,181.78.195.136,999,181.78.195.136:999,Elite,1489,EC,Ecuador,Naranjito,Ufinet Panama S.A.,205.235.1.36
+http,120.136.23.176,8800,120.136.23.176:8800,Elite,1702,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.79
+http,43.161.205.36,80,43.161.205.36:80,Elite,1709,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,103.188.168.225,8080,103.188.168.225:8080,Elite,2099,ID,Indonesia,Leu,PT Lintas Jaringan Nusantara,103.188.168.225
+http,200.63.104.131,8089,200.63.104.131:8089,Elite,2353,EC,Ecuador,Quito,Eliana Vanessa Morocho Oña,200.63.104.131
+http,103.155.196.178,8080,103.155.196.178:8080,Elite,2444,ID,Indonesia,Sukabumi,JEMBATANDATA,103.155.196.178
