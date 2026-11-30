@@ -1,26 +1,18 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,107.191.40.150,2011,107.191.40.150:2011,Elite,50,US,United States,Piscataway,The Constant Company,107.191.40.150
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,73,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,333,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,34.43.46.91,80,34.43.46.91:80,Elite,484,??,Unknown,-,-,34.143.61.41
-http,34.43.46.91,443,34.43.46.91:443,Elite,575,US,United States,Mountain View,Google LLC,34.143.60.169
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,748,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,950,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,177.234.217.83,999,177.234.217.83:999,Elite,1086,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.83
-http,4.144.146.21,80,4.144.146.21:80,Elite,1156,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1177,??,Unknown,-,-,102.244.78.57
-http,157.100.63.247,999,157.100.63.247:999,Elite,1248,EC,Ecuador,Quito,Ufinet Panama S.A.,157.100.63.247
-http,45.195.105.20,8080,45.195.105.20:8080,Elite,1265,IN,India,Mumbai,Real Time Data Services Private Limited,45.195.105.20
-http,120.136.23.70,8800,120.136.23.70:8800,Elite,1304,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.79
-http,120.136.23.170,8800,120.136.23.170:8800,Elite,1318,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.79
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,1522,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1595,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
-http,65.109.184.151,8443,65.109.184.151:8443,Elite,1819,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
-http,8.219.97.248,80,8.219.97.248:80,Elite,1849,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,180.180.156.126,80,180.180.156.126:80,Elite,1864,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,180.180.156.126
-http,42.112.14.230,2059,42.112.14.230:2059,Elite,2053,VN,Vietnam,Hanoi,Vietnam Internet Network Information Center,27.69.70.18
-http,200.70.35.2,8080,200.70.35.2:8080,Elite,2189,AR,Argentina,Lomas de Zamora,Telefonica de Argentina,201.190.178.191
-http,45.43.60.220,8080,45.43.60.220:8080,Elite,2236,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
-http,1.20.178.208,80,1.20.178.208:80,Elite,2250,TH,Thailand,Bangkok,TOT Public Company Limited,1.20.178.208
-http,103.156.16.237,8090,103.156.16.237:8090,Elite,2278,ID,Indonesia,Maribaya,RSTNET,103.156.16.237
-http,138.0.143.119,8080,138.0.143.119:8080,Elite,2290,BR,Brazil,Valparaíso,F.B. BABETO ME,138.0.143.119
+http,45.55.139.13,5533,45.55.139.13:5533,Elite,144,US,United States,Clifton,"DigitalOcean, LLC",45.55.139.13
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,183,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,550,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,34.43.46.91,443,34.43.46.91:443,Elite,557,US,United States,Mountain View,Google LLC,34.143.60.169
+http,31.77.18.217,10000,31.77.18.217:10000,Elite,685,SE,Sweden,Stockholm,Play2go - Fzco,31.77.18.217
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,693,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,65.109.184.151,8443,65.109.184.151:8443,Elite,730,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
+http,43.161.205.36,80,43.161.205.36:80,Elite,944,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,946,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
+http,4.144.146.21,80,4.144.146.21:80,Elite,1039,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1143,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1272,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1273,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
+http,181.188.238.196,999,181.188.238.196:999,Elite,1376,EC,Ecuador,Quito,Otecel S.A,181.188.238.193
+http,58.187.97.254,2049,58.187.97.254:2049,Elite,2035,VN,Vietnam,Ho Chi Minh City,FPT Telecom Company,116.104.53.115
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,2452,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
+http,111.119.162.248,10988,111.119.162.248:10988,Elite,2496,PK,Pakistan,Tando Adam,Connect Communication,80.174.118.48
