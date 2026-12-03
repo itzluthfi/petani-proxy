@@ -1,33 +1,17 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,45.55.139.13,5533,45.55.139.13:5533,Elite,51,US,United States,Clifton,"DigitalOcean, LLC",45.55.139.13
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,87,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,159.203.61.169,3128,159.203.61.169:3128,Elite,121,CA,Canada,Toronto,"DigitalOcean, LLC",159.203.61.169
-http,34.43.46.91,443,34.43.46.91:443,Elite,328,??,Unknown,-,-,34.143.61.41
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,474,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,137.31.54.25,9480,137.31.54.25:9480,Elite,515,??,Unknown,-,-,137.31.54.25
-http,34.43.46.91,80,34.43.46.91:80,Elite,547,US,United States,Mountain View,Google LLC,34.96.25.91
-http,137.31.54.25,443,137.31.54.25:443,Elite,579,??,Unknown,-,-,137.31.54.25
-http,65.109.190.30,8080,65.109.190.30:8080,Elite,610,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.190.30
-http,158.101.152.7,7890,158.101.152.7:7890,Elite,815,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,818,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,137.31.54.25,9443,137.31.54.25:9443,Elite,879,US,United States,San Jose,"ZSCALER, INC.",137.31.54.25
-http,130.110.103.245,3128,130.110.103.245:3128,Elite,940,SA,Saudi Arabia,Jeddah,Oracle Corporation,130.110.103.245
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1088,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,4.144.146.21,80,4.144.146.21:80,Elite,1166,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,1168,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,1206,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,45.194.90.225,8080,45.194.90.225:8080,Elite,1313,IN,India,Noida,Shanxi Liyun Breeding Co,45.194.90.225
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,1381,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1382,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1384,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1387,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1388,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1413,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1587,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1692,??,Unknown,-,-,102.244.78.57
-http,38.211.76.177,999,38.211.76.177:999,Elite,1780,CO,Colombia,Florencia,Cogent Communications,38.211.76.177
-http,187.62.106.161,999,187.62.106.161:999,Elite,1793,MX,Mexico,Atitalaquia,Hulux Telecomunicaciones,187.62.106.135
-http,171.5.23.152,8080,171.5.23.152:8080,Elite,1947,TH,Thailand,Phuket,TRIPLETNET,171.5.23.152
-http,38.41.0.60,11201,38.41.0.60:11201,Elite,2045,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
-http,42.112.14.230,2115,42.112.14.230:2115,Elite,2211,VN,Vietnam,Hanoi,Vietnam Internet Network Information Center,116.104.52.124
-http,103.244.243.155,3128,103.244.243.155:3128,Elite,2417,IN,India,Kolkata,Meghbela Entertainment Ltd,103.244.243.155
+http,209.97.150.167,3128,209.97.150.167:3128,Elite,48,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,63,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,491,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1028,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1098,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1141,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8090,102.244.78.61:8090,Elite,1146,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1152,??,Unknown,-,-,102.244.78.57
+http,128.199.202.122,8080,128.199.202.122:8080,Elite,1184,SG,Singapore,Singapore,"DigitalOcean, LLC",128.199.202.122
+http,4.144.146.21,80,4.144.146.21:80,Elite,1187,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1228,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,43.161.205.36,80,43.161.205.36:80,Elite,1519,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,1535,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
+http,8.219.97.248,80,8.219.97.248:80,Elite,2180,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,186.96.111.214,999,186.96.111.214:999,Elite,2256,CO,Colombia,Kennedy,TV AZTECA SUCURSAL COLOMBIA,147.75.122.107
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,2448,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
