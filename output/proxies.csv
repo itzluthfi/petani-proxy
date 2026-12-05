@@ -1,16 +1,23 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,167.99.8.113,8016,167.99.8.113:8016,Elite,68,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,73,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,80,34.43.46.91:80,Elite,425,US,United States,Mountain View,Google LLC,34.143.29.88
-http,43.128.144.133,18080,43.128.144.133:18080,Elite,967,KR,South Korea,Seoul,Shenzhen Tencent Computer Systems Company Limited,43.128.144.133
-http,65.108.203.35,28080,65.108.203.35:28080,Elite,992,FI,Finland,Helsinki,Hetzner Online GmbH,77.111.246.62
-http,4.144.146.21,80,4.144.146.21:80,Elite,1140,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1185,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,103.68.213.51,7789,103.68.213.51:7789,Elite,1289,ID,Indonesia,Malang,PT Mars Data Telekomunikasi,103.68.213.51
-http,122.54.141.104,5050,122.54.141.104:5050,Elite,1518,PH,Philippines,Manila,Philippine Long Distance Telephone Co.,122.54.141.104
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,1833,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,8.219.97.248,80,8.219.97.248:80,Elite,2015,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,2027,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,182.52.113.84,80,182.52.113.84:80,Elite,2065,TH,Thailand,Bangkok,TOT Public Company Limited,182.52.113.84
-http,165.99.194.240,8080,165.99.194.240:8080,Elite,2354,ID,Indonesia,Guyangan,PT Network Bumi Saridin,165.99.195.36
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,2376,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,47,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,38.196.216.19,999,38.196.216.19:999,Elite,404,DO,Dominican Republic,Boca Chica,Cogent Communications,38.196.216.21
+http,79.106.229.208,8989,79.106.229.208:8989,Elite,700,AL,Albania,Tirana,DUR-ISP,79.106.229.208
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1080,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1107,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1112,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1116,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1121,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1125,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1127,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1142,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,4.144.146.21,80,4.144.146.21:80,Elite,1154,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1165,??,Unknown,-,-,102.244.78.57
+http,162.4.219.111,8080,162.4.219.111:8080,Elite,1253,ID,Indonesia,Cikarang,PT Nexzet Network Digital,162.4.219.111
+http,43.161.205.36,80,43.161.205.36:80,Elite,1271,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,206.135.47.106,999,206.135.47.106:999,Elite,1320,MX,Mexico,Los Ramírez,GTT Americas,206.135.47.106
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,1833,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
+http,103.188.168.225,8080,103.188.168.225:8080,Elite,1837,ID,Indonesia,Karawang,PT Lintas Jaringan Nusantara,103.188.168.225
+http,103.179.228.42,80,103.179.228.42:80,Elite,2172,IN,India,Ahmedabad,Bytrix Net Pvt. Ltd.,103.179.228.42
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,2353,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
+http,190.104.35.30,8081,190.104.35.30:8081,Elite,2436,AR,Argentina,Santos Lugares,Jumpnet Soluciones de Internet S.R.L.,190.104.35.30
+http,116.104.53.115,2042,116.104.53.115:2042,Elite,2485,VN,Vietnam,Hanoi,Viettel Group,116.104.55.217
