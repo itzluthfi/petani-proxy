@@ -1,14 +1,21 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,322,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,204.168.225.55,8888,204.168.225.55:8888,Elite,805,FI,Finland,Helsinki,Hetzner Online GmbH,104.28.222.16
-http,89.216.117.200,3128,89.216.117.200:3128,Elite,1012,RS,Serbia,Belgrade,Serbia Broadband,89.216.117.200
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1241,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1307,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1337,??,Unknown,-,-,102.244.78.57
-http,144.24.72.155,20202,144.24.72.155:20202,Elite,1441,KR,South Korea,Chuncheon,Oracle Corporation,192.253.229.199
-http,45.194.2.104,8080,45.194.2.104:8080,Elite,1485,IN,India,Noida,Infinivan Inc,45.194.2.104
-http,161.35.70.249,80,161.35.70.249:80,Elite,1685,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,171.253.93.127,2103,171.253.93.127:2103,Elite,1778,VN,Vietnam,Hanoi,Viettel Corporation,116.104.55.217
-http,158.101.152.7,7890,158.101.152.7:7890,Elite,1987,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
-http,58.187.97.254,2063,58.187.97.254:2063,Elite,2136,VN,Vietnam,Ho Chi Minh City,FPT Telecom Company,116.104.55.217
-http,42.112.14.230,2045,42.112.14.230:2045,Elite,2361,VN,Vietnam,Hanoi,Vietnam Internet Network Information Center,42.112.14.230
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,181,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,138.68.60.8,3128,138.68.60.8:3128,Elite,237,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,320,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,34.43.46.91,80,34.43.46.91:80,Elite,353,??,Unknown,-,-,34.143.48.191
+http,34.43.46.91,443,34.43.46.91:443,Elite,451,US,United States,Mountain View,Google LLC,34.143.48.191
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,845,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,4.144.146.21,80,4.144.146.21:80,Elite,1056,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
+http,43.161.205.36,80,43.161.205.36:80,Elite,1122,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1139,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1168,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1197,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1209,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1211,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1245,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1259,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,103.18.205.162,8080,103.18.205.162:8080,Elite,1471,BD,Bangladesh,Dhaka,Circle Network,103.18.205.162
+http,45.174.241.224,999,45.174.241.224:999,Elite,1524,MX,Mexico,Carlos A. Madrazo,Sistemas Y Soluciones De Campeche SAS De CV,45.174.241.225
+http,36.66.121.131,8080,36.66.121.131:8080,Elite,1843,ID,Indonesia,East Jakarta,Telekomunikasi Indonesia,36.66.121.131
+http,109.202.17.151,8090,109.202.17.151:8090,Elite,2065,RU,Russia,Novosibirsk,JSC Avantel. Novosibirsk network,109.202.17.155
+http,14.102.154.205,8080,14.102.154.205:8080,Elite,2408,ID,Indonesia,Bandung,SKYLINE,14.102.154.205
