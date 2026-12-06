@@ -1,12 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,61,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,167.99.8.113,8020,167.99.8.113:8020,Elite,139,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,193.35.17.228,18080,193.35.17.228:18080,Elite,779,FI,Finland,Helsinki,Play2go International Limited,193.35.17.228
-http,20.33.10.79,80,20.33.10.79:80,Elite,1554,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1604,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,38.19.43.187,999,38.19.43.187:999,Elite,1698,CO,Colombia,Bogotá,Super Redes S.A.S,38.19.43.184
-http,201.4.65.74,8080,201.4.65.74:8080,Elite,1955,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.4.65.74
-http,158.58.187.50,8080,158.58.187.50:8080,Elite,2068,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,104.167.27.238
-http,70.38.101.182,40000,70.38.101.182:40000,Elite,2271,CA,Canada,Montreal,Leaseweb Canada Inc.,104.28.246.50
-http,4.144.146.21,80,4.144.146.21:80,Elite,2329,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
-http,45.26.30.144,8888,45.26.30.144:8888,Elite,2489,US,United States,Friendswood,"AT&T Enterprises, LLC",92.119.18.17
+http,31.131.248.48,3129,31.131.248.48:3129,Elite,842,RU,Russia,St Petersburg,JSC Selectel,31.131.248.48
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1046,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1121,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1122,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1133,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1138,??,Unknown,-,-,102.244.78.57
+http,165.22.99.36,8013,165.22.99.36:8013,Elite,1154,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1158,??,Unknown,-,-,102.244.78.57
+http,45.195.91.59,8080,45.195.91.59:8080,Elite,1394,IN,India,Noida,Real Time Data Services Private Limited,45.195.91.59
+http,144.79.187.54,8080,144.79.187.54:8080,Elite,1997,ID,Indonesia,Tebingtinggi,PT Antar Fiber Optik,144.79.187.46
+http,103.82.246.19,6080,103.82.246.19:6080,Elite,2033,ID,Indonesia,Tulangan Utara,PT Master Star Network,103.82.246.23
