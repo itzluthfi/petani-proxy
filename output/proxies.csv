@@ -1,15 +1,14 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,128,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,294,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,47.254.122.220,5443,47.254.122.220:5443,Elite,327,US,United States,Minkler,Alibaba Cloud LLC,47.254.122.220
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,824,US,United States,Seattle,Black Apple,151.243.153.157
-http,165.22.99.36,8018,165.22.99.36:8018,Elite,1131,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1164,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1165,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1175,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1178,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1198,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,103.101.98.145,8080,103.101.98.145:8080,Elite,1384,BD,Bangladesh,Gulshan,BD Max Online,103.101.98.232
-http,111.119.162.248,10988,111.119.162.248:10988,Elite,1596,PK,Pakistan,Tando Adam,Connect Communication,151.241.19.36
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,1897,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,180.191.14.210,8081,180.191.14.210:8081,Elite,2319,PH,Philippines,Cabanatuan City,Globe Telecom,180.191.14.210
+http,209.97.150.167,3128,209.97.150.167:3128,Elite,153,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,195,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,43.167.221.153,8080,43.167.221.153:8080,Elite,741,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,789,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
+http,43.153.28.68,3128,43.153.28.68:3128,Elite,910,US,United States,Santa Clara,Shenzhen Tencent Computer Systems Company Limited,43.153.28.68
+http,47.254.213.60,1082,47.254.213.60:1082,Elite,1071,??,Unknown,-,-,47.254.213.60
+http,47.254.213.60,1081,47.254.213.60:1081,Elite,1093,MY,Malaysia,Kuala Lumpur,Alibaba Cloud LLC,47.254.213.60
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1153,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1195,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1210,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1213,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,154.201.127.230,8080,154.201.127.230:8080,Elite,1525,IN,India,Noida,Real Time Data Services Private Limited,154.201.127.230
+http,43.161.205.36,80,43.161.205.36:80,Elite,2425,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
