@@ -1,15 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,51,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,167.99.8.113,8009,167.99.8.113:8009,Elite,260,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,34.43.46.91,80,34.43.46.91:80,Elite,334,??,Unknown,-,-,35.230.220.232
-http,181.37.240.89,999,181.37.240.89:999,Elite,372,DO,Dominican Republic,Santo Domingo,Altice Dominicana S.A.,181.37.240.89
-http,34.43.46.91,443,34.43.46.91:443,Elite,477,US,United States,Mountain View,Google LLC,34.143.61.41
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1112,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,4.144.146.21,80,4.144.146.21:80,Elite,1205,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
-http,105.174.43.194,8080,105.174.43.194:8080,Elite,1288,AO,Angola,Lobito,UNITEL SA,105.174.43.194
-http,103.162.63.70,8080,103.162.63.70:8080,Elite,1291,ID,Indonesia,Pesahangan,PT Ring Media Nusantara,103.162.63.70
-http,45.194.3.225,8080,45.194.3.225:8080,Elite,1399,IN,India,Noida,CtrlS,45.194.3.225
-http,185.181.8.174,808,185.181.8.174:808,Elite,1495,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
-http,87.241.198.70,8080,87.241.198.70:8080,Elite,1783,RU,Russia,Moscow,MVP EVGENIYA,89.189.184.73
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,1993,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,177.234.217.235,999,177.234.217.235:999,Elite,1996,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.92
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,181,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,138.68.60.8,3128,138.68.60.8:3128,Elite,425,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
+http,167.99.8.113,8005,167.99.8.113:8005,Elite,524,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
+http,91.107.186.23,8081,91.107.186.23:8081,Elite,712,DE,Germany,Frankfurt Am Main,Hetzner Online AG,159.89.181.179
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,716,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1069,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1159,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1178,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1182,??,Unknown,-,-,102.244.78.57
