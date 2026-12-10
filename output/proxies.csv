@@ -1,10 +1,7 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,181,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,138.68.60.8,3128,138.68.60.8:3128,Elite,425,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
-http,167.99.8.113,8005,167.99.8.113:8005,Elite,524,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,91.107.186.23,8081,91.107.186.23:8081,Elite,712,DE,Germany,Frankfurt Am Main,Hetzner Online AG,159.89.181.179
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,716,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1069,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1159,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1178,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1182,??,Unknown,-,-,102.244.78.57
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,146,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,443,34.43.46.91:443,Elite,886,US,United States,Mountain View,Google LLC,34.143.48.191
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1183,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,1948,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,2451,VN,Vietnam,Dich Vong,INETACADEMY,42.113.87.91
+http,180.191.229.72,5050,180.191.229.72:5050,Elite,2489,PH,Philippines,Talisay City,Globe Telecom,180.191.229.72
