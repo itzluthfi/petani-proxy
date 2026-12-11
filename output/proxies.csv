@@ -1,7 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,146,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,443,34.43.46.91:443,Elite,886,US,United States,Mountain View,Google LLC,34.143.48.191
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1183,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,1948,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,103.82.20.76,8080,103.82.20.76:8080,Elite,2451,VN,Vietnam,Dich Vong,INETACADEMY,42.113.87.91
-http,180.191.229.72,5050,180.191.229.72:5050,Elite,2489,PH,Philippines,Talisay City,Globe Telecom,180.191.229.72
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,57,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,344,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,909,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1188,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,45.195.91.59,8080,45.195.91.59:8080,Elite,1393,IN,India,Noida,Real Time Data Services Private Limited,45.195.91.59
+http,209.97.204.27,8080,209.97.204.27:8080,Elite,1698,CA,Canada,Kelowna,Hut 8 Mining Corp.,209.97.204.2
+http,187.251.224.167,80,187.251.224.167:80,Elite,1981,MX,Mexico,San José de Durán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",187.251.224.167
+http,206.135.47.110,999,206.135.47.110:999,Elite,1988,MX,Mexico,Los Ramírez,GTT Americas,206.135.47.106
+http,180.180.156.68,80,180.180.156.68:80,Elite,2453,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,180.180.156.68
