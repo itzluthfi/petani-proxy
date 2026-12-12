@@ -1,12 +1,34 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,159.203.61.169,3128,159.203.61.169:3128,Elite,132,CA,Canada,Toronto,"DigitalOcean, LLC",159.203.61.169
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,172,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,134.209.29.120,3128,134.209.29.120:3128,Elite,557,GB,United Kingdom,Slough,"DigitalOcean, LLC",134.209.29.120
-http,34.43.46.91,443,34.43.46.91:443,Elite,707,??,Unknown,-,-,34.143.48.191
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,822,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,34.43.46.91,80,34.43.46.91:80,Elite,1156,US,United States,Mountain View,Google LLC,34.143.55.195
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1189,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,177.234.222.106,999,177.234.222.106:999,Elite,1993,EC,Ecuador,Riobamba,Ufinet Panama S.A.,177.234.222.108
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,2009,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,210.8.69.104,808,210.8.69.104:808,Elite,2062,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.104
-http,210.176.45.235,8080,210.176.45.235:8080,Elite,2138,TW,Taiwan,Taipei,Telstra TOP Victory,210.176.45.229
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,226,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,177.234.210.47,999,177.234.210.47:999,Elite,706,EC,Ecuador,Guayaquil,Ufinet Panama S.A.,177.234.211.146
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,805,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,201.87.244.226,5050,201.87.244.226:5050,Elite,939,BR,Brazil,Brasília,Allrede Telecom Ltda,201.87.244.226
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,969,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,180.191.21.49,8081,180.191.21.49:8081,Elite,1054,PH,Philippines,Cabanatuan City,Globe Telecom,180.191.21.49
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1071,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,83.143.29.225,80,83.143.29.225:80,Elite,1345,BW,Botswana,Gaborone,VBN Services,83.143.24.66
+http,1.20.178.251,80,1.20.178.251:80,Elite,1372,TH,Thailand,Pattaya,TOT Public Company Limited,1.20.178.251
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,1396,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1452,VN,Vietnam,Dich Vong,INETACADEMY,115.74.7.250
+http,190.97.231.0,999,190.97.231.0:999,Elite,1470,VE,Venezuela,Ruiz Pineda,Viginet C.A,190.97.231.0
+http,179.184.163.133,44443,179.184.163.133:44443,Elite,1630,BR,Brazil,Belo Horizonte,TELEFÔNICA BRASIL S.A,186.232.94.66
+http,36.94.27.65,8080,36.94.27.65:8080,Elite,1669,ID,Indonesia,Bandung,PT. Telekomunikasi Indonesia,36.94.27.65
+http,181.78.174.14,8080,181.78.174.14:8080,Elite,1701,CO,Colombia,Bogotá,Ufinet Panama S.A.,181.78.174.14
+http,179.1.182.19,999,179.1.182.19:999,Elite,1743,CO,Colombia,Aipe,Internexa S.a. E.S.P,179.1.182.20
+http,103.172.42.81,1111,103.172.42.81:1111,Elite,1852,ID,Indonesia,Karawang,PT Media Solusi Sukses,150.107.104.190
+http,187.190.58.152,8081,187.190.58.152:8081,Elite,1938,MX,Mexico,Culiacán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",187.190.58.152
+http,187.108.238.122,8080,187.108.238.122:8080,Elite,1983,BR,Brazil,São Paulo,Ufinet Brasil S.A.,187.108.238.122
+http,160.25.196.31,8080,160.25.196.31:8080,Elite,2055,ID,Indonesia,Bojonegoro,PT Rnet Mitra Sentosa,160.25.196.31
+http,165.99.192.21,1111,165.99.192.21:1111,Elite,2076,ID,Indonesia,Depok,PT IDN NUSANTARA NETWORK,165.99.192.31
+http,210.8.69.104,808,210.8.69.104:808,Elite,2118,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.104
+http,8.218.254.152,80,8.218.254.152:80,Elite,2118,HK,Hong Kong,Hong Kong,"Alibaba (US) Technology Co., Ltd.",8.218.254.152
+http,103.156.17.253,8085,103.156.17.253:8085,Elite,2123,ID,Indonesia,Indramayu,RSTNET,103.156.17.253
+http,103.156.17.125,8818,103.156.17.125:8818,Elite,2124,ID,Indonesia,Pamanukan,RSTNET,103.156.17.125
+http,157.15.187.18,8080,157.15.187.18:8080,Elite,2205,ID,Indonesia,Kertosari,HAPPYINET,157.15.187.18
+http,157.20.35.34,8181,157.20.35.34:8181,Elite,2209,ID,Indonesia,Jakarta,PT Desible Eradata Komunikasi,157.20.35.46
+http,202.58.77.73,800,202.58.77.73:800,Elite,2226,ID,Indonesia,Blitar,PT Data Buana Nusantara,202.58.72.109
+http,187.251.224.167,80,187.251.224.167:80,Elite,2271,MX,Mexico,San José de Durán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",187.251.224.167
+http,103.134.221.52,1111,103.134.221.52:1111,Elite,2337,ID,Indonesia,Ciampea,PT GLOBAL MEDIA PRATAMA SOLUSINDO,103.134.223.0
+http,177.234.217.84,999,177.234.217.84:999,Elite,2358,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.83
+http,38.171.255.232,999,38.171.255.232:999,Elite,2407,VE,Venezuela,Maracaibo,Cogent Communications,38.171.255.232
+http,202.136.82.116,8099,202.136.82.116:8099,Elite,2460,ID,Indonesia,Driyorejo,PT GIRI DATA SOLUSINDO,202.136.82.117
