@@ -273,6 +273,11 @@ Kalau lu butuh file mentahan buat disuntik ke software bot lain (Proxifier, Open
 # Clone & jalankan gateway port 8888 di background
 git clone https://github.com/itzluthfi/petani-proxy.git
 cd petani-proxy
+
+# (Opsional) Asia Tenggara only — set di file .env sebelah docker-compose.yml:
+#   GATEWAY_COUNTRY=SEA     -> ID, SG, MY, TH, VN, PH, BN, MM, KH, LA, TL
+#   GATEWAY_COUNTRY=ID,SG   -> daftar ISO 2 huruf bebas
+# Kosongkan / hapus untuk pool global. Filter berlaku juga untuk auto-refill 24/7.
 docker compose up -d
 ```
 

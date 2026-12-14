@@ -1493,11 +1493,19 @@ def main():
 
     if args.daemon_gateway:
         from core.server import start_proxy_server
-        from core.fast_validator import run_fast_harvester
+        from core.fast_validator import run_fast_harvester, parse_country_filter
+        # GATEWAY_HOST/PORT are set by the container image; local runs keep loopback.
+        gw_host = os.getenv("GATEWAY_HOST", "127.0.0.1")
+        gw_port = int(os.getenv("PORT", "8888"))
+        # CLI --country overrides GATEWAY_COUNTRY; normalize into env so auto-refill keeps the same filter.
+        country_codes = parse_country_filter(args.country or os.getenv("GATEWAY_COUNTRY"))
+        if country_codes:
+            os.environ["GATEWAY_COUNTRY"] = ",".join(country_codes)
+            print(f"\n{Fore.GREEN}🌍 Filter negara aktif: {','.join(country_codes)}{Style.RESET_ALL}")
         print(f"\n{Fore.GREEN}🛡️ Menyiapkan amunisi awal untuk 24/7 Resilient Gateway...{Style.RESET_ALL}")
-        initial = run_fast_harvester(max_latency_ms=args.max_latency, target_count=10, sync_db=bool(router_db))
-        print(f"\n{Fore.GREEN}✓ Meluncurkan Gateway di http://127.0.0.1:8888 dengan auto-healer...{Style.RESET_ALL}\n")
-        start_proxy_server(initial, port=8888, background=False, enable_health_check=True, health_check_interval=90, min_healthy_count=5)
+        initial = run_fast_harvester(max_latency_ms=args.max_latency, target_count=10, sync_db=bool(router_db), country_filter=country_codes)
+        print(f"\n{Fore.GREEN}✓ Meluncurkan Gateway di http://{gw_host}:{gw_port} dengan auto-healer...{Style.RESET_ALL}\n")
+        start_proxy_server(initial, host=gw_host, port=gw_port, background=False, enable_health_check=True, health_check_interval=90, min_healthy_count=5)
         return
 
     if args.webshare is not None:

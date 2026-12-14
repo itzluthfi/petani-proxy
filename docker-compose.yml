@@ -12,6 +12,7 @@ services:
     environment:
       - PYTHONUNBUFFERED=1
       - PORT=8888
+      - GATEWAY_COUNTRY=${GATEWAY_COUNTRY:-}
     volumes:
       - ./output:/app/output
       - ./config:/app/config

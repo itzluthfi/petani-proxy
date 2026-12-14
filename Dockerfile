@@ -5,7 +5,8 @@ LABEL description="PetaniProxy - High-Performance Rotating Proxy Gateway, WARP &
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
-    PORT=8888
+    PORT=8888 \
+    GATEWAY_HOST=0.0.0.0
 
 WORKDIR /app
 
@@ -30,5 +31,5 @@ EXPOSE 8888
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
   CMD curl -f http://127.0.0.1:8888/api/status || exit 1
 
-# Default command: run rotating proxy gateway
-CMD ["python", "main.py", "--gateway", "--port", "8888", "--background"]
+# Default command: run 24/7 rotating proxy gateway (validated by tests/test_docker_cli.py)
+CMD ["python", "main.py", "--daemon-gateway"]
