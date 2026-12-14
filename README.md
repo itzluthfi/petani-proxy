@@ -278,8 +278,13 @@ cd petani-proxy
 #   GATEWAY_COUNTRY=SEA     -> ID, SG, MY, TH, VN, PH, BN, MM, KH, LA, TL
 #   GATEWAY_COUNTRY=ID,SG   -> daftar ISO 2 huruf bebas
 # Kosongkan / hapus untuk pool global. Filter berlaku juga untuk auto-refill 24/7.
+
+# Default production: bind 127.0.0.1, user non-root, log rotate 3x3 MB,
+# limit CPU/RAM, healthcheck, restart unless-stopped.
 docker compose up -d
 ```
+
+> **Tuning produksi** (semua via `.env`, lihat `.env.example`): `PUID`/`PGID` harus pemilik folder `./output` & `./config`; `GATEWAY_BIND=0.0.0.0` untuk expose ke LAN (ini proxy terbuka — pasang auth/reverse-proxy dulu); `GATEWAY_CPU_LIMIT`/`GATEWAY_MEMORY_LIMIT`, `MAX_LATENCY_MS`, `AUTO_HEALER_INTERVAL`, `MIN_HEALTHY_COUNT`. Log container berotasi otomatis (json-file, 3 file × 3 MB, terkompresi).
 
 #### Opsi 2: Jalankan Langsung (Windows / Linux / macOS)
 ```bash
