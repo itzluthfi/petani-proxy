@@ -1,30 +1,20 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,104.36.232.109,8080,104.36.232.109:8080,Elite,272,US,United States,Kennewick,Desert Winds Wireless,104.36.233.5
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,310,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,80,34.43.46.91:80,Elite,329,US,United States,Mountain View,Google LLC,34.143.62.203
-http,34.43.46.91,443,34.43.46.91:443,Elite,420,??,Unknown,-,-,34.143.62.203
-http,144.126.234.122,10000,144.126.234.122:10000,Elite,645,GB,United Kingdom,Slough,"DigitalOcean, LLC",144.126.234.122
-http,144.126.234.231,10000,144.126.234.231:10000,Elite,682,GB,United Kingdom,Slough,"DigitalOcean, LLC",144.126.234.231
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,692,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,158.180.35.21,8888,158.180.35.21:8888,Elite,762,DE,Germany,Frankfurt am Main,Oracle Corporation,45.87.212.184
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,831,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,188.127.227.240,3129,188.127.227.240:3129,Elite,970,RU,Russia,Moscow,LLC Smart Ape,188.127.227.240
-http,135.106.176.251,1081,135.106.176.251:1081,Elite,1090,RU,Russia,Moscow,JSC Selectel,188.130.141.144
-http,43.161.236.252,8888,43.161.236.252:8888,Elite,1105,HK,Hong Kong,Hong Kong,Aceville Pte.ltd,43.161.236.252
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1212,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1222,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1224,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1233,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1243,??,Unknown,-,-,102.244.78.57
-http,138.2.217.100,8888,138.2.217.100:8888,Elite,1307,US,United States,Ashburn,Oracle Corporation,138.2.217.100
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1313,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,111.193.226.105,7890,111.193.226.105:7890,Elite,1384,CN,China,Beijing,China Unicom Beijing Province Network,103.121.208.214
-http,45.194.3.132,8080,45.194.3.132:8080,Elite,1463,IN,India,Noida,CtrlS,45.194.3.132
-http,45.194.3.11,8080,45.194.3.11:8080,Elite,1464,IN,India,Noida,CtrlS,45.194.3.11
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1464,??,Unknown,-,-,102.244.78.57
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,1468,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,43.161.205.36,80,43.161.205.36:80,Elite,1511,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,103.155.196.183,8080,103.155.196.183:8080,Elite,1806,ID,Indonesia,Sukabumi,JEMBATANDATA,103.155.196.183
-http,45.179.200.37,999,45.179.200.37:999,Elite,1838,CO,Colombia,Bogotá,NET&COM LTDA.,45.179.200.36
-http,103.244.169.150,8080,103.244.169.150:8080,Elite,2293,IN,India,Hyderabad,Microsense Private Limited,103.244.169.106
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,2338,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
+http,138.68.60.8,8080,138.68.60.8:8080,Elite,161,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
+http,209.97.150.167,3128,209.97.150.167:3128,Elite,249,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,270,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,176.111.37.5,39811,176.111.37.5:39811,Elite,770,HK,Hong Kong,Tsim Sha Tsui,Cogento Backbone Limited,176.111.37.5
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,799,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1096,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1165,??,Unknown,-,-,102.244.78.57
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,1186,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1189,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,1208,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1224,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1227,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1232,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1242,??,Unknown,-,-,102.244.78.57
+http,103.220.45.207,8080,103.220.45.207:8080,Elite,1294,ID,Indonesia,Sumbawa Besar,PT. JARINGAN NUSANTARA SAMOTA,180.245.17.99
+http,104.36.232.109,8080,104.36.232.109:8080,Elite,1349,US,United States,Kennewick,Desert Winds Wireless,104.36.233.5
+http,134.122.111.42,3280,134.122.111.42:3280,Elite,1471,GB,United Kingdom,Slough,"DigitalOcean, LLC",134.122.111.42
+http,177.234.217.45,999,177.234.217.45:999,Elite,1511,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
+http,38.43.126.73,999,38.43.126.73:999,Elite,1533,CO,Colombia,Guateque,Blue Telecomunicaciones SAS,38.43.126.198
