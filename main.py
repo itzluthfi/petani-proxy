@@ -1402,6 +1402,27 @@ def run_async_pipeline(accounts: int = 10, headless: bool = False, mail_provider
 
     print(f"\n{Fore.GREEN}✓ Pipeline Asinkron Selesai! Semua akun dan proxy berhasil dipanen.{Style.RESET_ALL}\n")
 
+def _env_int(name: str, default: int, minimum: int = 1) -> int:
+    """
+    @purpose Read a bounded integer from the environment (container ops tuning).
+    @param name Environment variable name.
+    @param default Value used when unset or blank.
+    @param minimum Smallest accepted value.
+    @returns Parsed integer.
+    @throws SystemExit With a clear message on malformed or out-of-range input.
+    """
+    raw = os.getenv(name)
+    if raw is None or not raw.strip():
+        return default
+    try:
+        value = int(raw)
+    except ValueError:
+        raise SystemExit(f"{name} must be an integer, got {raw!r}") from None
+    if value < minimum:
+        raise SystemExit(f"{name} must be >= {minimum}, got {value}")
+    return value
+
+
 def main():
     if len(sys.argv) == 1:
         show_interactive_menu()
@@ -1433,7 +1454,7 @@ def main():
     parser.add_argument("--sync-9router", type=str, default=None, help="Path to BansosRouter/9Router data.sqlite for direct database sync (or 'auto')")
     parser.add_argument("--warp", "-C", action="store_true", help="Generate Cloudflare WARP WireGuard & Sing-box profile (zero captcha, unlimited)")
     parser.add_argument("--fast-harvest", "-F", type=int, nargs="?", const=15, default=None, help="Run ultra-fast aiohttp proxy harvester for N targets")
-    parser.add_argument("--max-latency", type=int, default=1200, help="Maximum latency in ms for fast harvester (default: 1200)")
+    parser.add_argument("--max-latency", type=int, default=_env_int("MAX_LATENCY_MS", 1200), help="Maximum latency in ms for fast harvester (default: MAX_LATENCY_MS env or 1200)")
     parser.add_argument("--daemon-gateway", "-G", action="store_true", help="Run 24/7 resilient local gateway on port 8888 with auto-healer")
     parser.add_argument("--webshare", "-W", type=int, nargs="?", const=1, default=None, help="Trigger Webshare Residential Hunter for N accounts (default: 1)")
     parser.add_argument("--grok-farm", "-K", type=int, nargs="?", const=1, default=None, help="Ternak Akun Grok xAI secara otomatis untuk N akun (default: 1)")
@@ -1493,11 +1514,27 @@ def main():
 
     if args.daemon_gateway:
         from core.server import start_proxy_server
-        from core.fast_validator import run_fast_harvester
+        from core.fast_validator import run_fast_harvester, parse_country_filter
+        # GATEWAY_HOST/PORT are set by the container image; local runs keep loopback.
+        gw_host = os.getenv("GATEWAY_HOST", "127.0.0.1")
+        gw_port = int(os.getenv("PORT", "8888"))
+        # CLI --country overrides GATEWAY_COUNTRY; normalize into env so auto-refill keeps the same filter.
+        country_codes = parse_country_filter(args.country or os.getenv("GATEWAY_COUNTRY"))
+        if country_codes:
+            os.environ["GATEWAY_COUNTRY"] = ",".join(country_codes)
+            print(f"\n{Fore.GREEN}🌍 Filter negara aktif: {','.join(country_codes)}{Style.RESET_ALL}")
         print(f"\n{Fore.GREEN}🛡️ Menyiapkan amunisi awal untuk 24/7 Resilient Gateway...{Style.RESET_ALL}")
-        initial = run_fast_harvester(max_latency_ms=args.max_latency, target_count=10, sync_db=bool(router_db))
-        print(f"\n{Fore.GREEN}✓ Meluncurkan Gateway di http://127.0.0.1:8888 dengan auto-healer...{Style.RESET_ALL}\n")
-        start_proxy_server(initial, port=8888, background=False, enable_health_check=True, health_check_interval=90, min_healthy_count=5)
+        initial = run_fast_harvester(max_latency_ms=args.max_latency, target_count=10, sync_db=bool(router_db), country_filter=country_codes)
+        print(f"\n{Fore.GREEN}✓ Meluncurkan Gateway di http://{gw_host}:{gw_port} dengan auto-healer...{Style.RESET_ALL}\n")
+        start_proxy_server(
+            initial,
+            host=gw_host,
+            port=gw_port,
+            background=False,
+            enable_health_check=True,
+            health_check_interval=_env_int("AUTO_HEALER_INTERVAL", 90, minimum=10),
+            min_healthy_count=_env_int("MIN_HEALTHY_COUNT", 5)
+        )
         return
 
     if args.webshare is not None:
