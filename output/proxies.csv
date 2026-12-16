@@ -1,20 +1,22 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,138.68.60.8,8080,138.68.60.8:8080,Elite,161,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
-http,209.97.150.167,3128,209.97.150.167:3128,Elite,249,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,270,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,176.111.37.5,39811,176.111.37.5:39811,Elite,770,HK,Hong Kong,Tsim Sha Tsui,Cogento Backbone Limited,176.111.37.5
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,799,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1096,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1165,??,Unknown,-,-,102.244.78.57
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,1186,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1189,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,1208,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1224,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1227,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1232,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1242,??,Unknown,-,-,102.244.78.57
-http,103.220.45.207,8080,103.220.45.207:8080,Elite,1294,ID,Indonesia,Sumbawa Besar,PT. JARINGAN NUSANTARA SAMOTA,180.245.17.99
-http,104.36.232.109,8080,104.36.232.109:8080,Elite,1349,US,United States,Kennewick,Desert Winds Wireless,104.36.233.5
-http,134.122.111.42,3280,134.122.111.42:3280,Elite,1471,GB,United Kingdom,Slough,"DigitalOcean, LLC",134.122.111.42
-http,177.234.217.45,999,177.234.217.45:999,Elite,1511,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
-http,38.43.126.73,999,38.43.126.73:999,Elite,1533,CO,Colombia,Guateque,Blue Telecomunicaciones SAS,38.43.126.198
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,56,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,254,??,Unknown,-,-,34.143.61.41
+http,34.43.46.91,443,34.43.46.91:443,Elite,282,US,United States,Mountain View,Google LLC,34.143.61.41
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1012,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1048,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,138.2.217.100,8888,138.2.217.100:8888,Elite,1079,US,United States,Ashburn,Oracle Corporation,138.2.217.100
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1095,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,112.208.165.218,8081,112.208.165.218:8081,Elite,1209,PH,Philippines,Makati City,Philippine Long Distance Telephone Co.,112.208.168.139
+http,38.210.201.192,999,38.210.201.192:999,Elite,1329,MX,Mexico,Aguascalientes,Cogent Communications,38.210.201.204
+http,36.64.44.51,8080,36.64.44.51:8080,Elite,1346,ID,Indonesia,Depok,PT. Telekomunikasi Indonesia,36.64.44.51
+http,185.225.40.122,8081,185.225.40.122:8081,Elite,1349,SY,Syria,Homs,sy-samaweb,185.225.40.122
+http,114.5.97.150,8080,114.5.97.150:8080,Elite,1370,ID,Indonesia,Surabaya,PT. INDOSAT Tbk,114.5.97.150
+http,187.172.50.220,999,187.172.50.220:999,Elite,1395,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1435,VN,Vietnam,Dich Vong,INETACADEMY,42.113.232.146
+http,38.51.243.189,999,38.51.243.189:999,Elite,1810,CO,Colombia,Túquerres,Intercomm de Narino,38.51.243.187
+http,38.225.116.52,999,38.225.116.52:999,Elite,1884,CL,Chile,Nancagua,Vallenet SPA,38.225.116.104
+http,151.243.153.157,8118,151.243.153.157:8118,Elite,2064,US,United States,Seattle,Black Apple,151.243.153.157
+http,38.225.36.92,999,38.225.36.92:999,Elite,2092,PE,Peru,San Juan de Lurigancho,Conex TV E.I.R.L,190.83.60.36
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,2108,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,38.188.201.10,999,38.188.201.10:999,Elite,2172,VE,Venezuela,Valera,"SPEEDNET, C.A",38.188.201.14
+http,118.172.184.25,8180,118.172.184.25:8180,Elite,2239,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,182.53.143.200
