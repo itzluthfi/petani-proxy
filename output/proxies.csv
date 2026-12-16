@@ -1,22 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,56,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,80,34.43.46.91:80,Elite,254,??,Unknown,-,-,34.143.61.41
-http,34.43.46.91,443,34.43.46.91:443,Elite,282,US,United States,Mountain View,Google LLC,34.143.61.41
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1012,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1048,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,138.2.217.100,8888,138.2.217.100:8888,Elite,1079,US,United States,Ashburn,Oracle Corporation,138.2.217.100
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1095,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,112.208.165.218,8081,112.208.165.218:8081,Elite,1209,PH,Philippines,Makati City,Philippine Long Distance Telephone Co.,112.208.168.139
-http,38.210.201.192,999,38.210.201.192:999,Elite,1329,MX,Mexico,Aguascalientes,Cogent Communications,38.210.201.204
-http,36.64.44.51,8080,36.64.44.51:8080,Elite,1346,ID,Indonesia,Depok,PT. Telekomunikasi Indonesia,36.64.44.51
-http,185.225.40.122,8081,185.225.40.122:8081,Elite,1349,SY,Syria,Homs,sy-samaweb,185.225.40.122
-http,114.5.97.150,8080,114.5.97.150:8080,Elite,1370,ID,Indonesia,Surabaya,PT. INDOSAT Tbk,114.5.97.150
-http,187.172.50.220,999,187.172.50.220:999,Elite,1395,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
-http,103.82.20.76,8080,103.82.20.76:8080,Elite,1435,VN,Vietnam,Dich Vong,INETACADEMY,42.113.232.146
-http,38.51.243.189,999,38.51.243.189:999,Elite,1810,CO,Colombia,Túquerres,Intercomm de Narino,38.51.243.187
-http,38.225.116.52,999,38.225.116.52:999,Elite,1884,CL,Chile,Nancagua,Vallenet SPA,38.225.116.104
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,2064,US,United States,Seattle,Black Apple,151.243.153.157
-http,38.225.36.92,999,38.225.36.92:999,Elite,2092,PE,Peru,San Juan de Lurigancho,Conex TV E.I.R.L,190.83.60.36
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,2108,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,38.188.201.10,999,38.188.201.10:999,Elite,2172,VE,Venezuela,Valera,"SPEEDNET, C.A",38.188.201.14
-http,118.172.184.25,8180,118.172.184.25:8180,Elite,2239,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,182.53.143.200
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,225,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,161.35.70.249,3128,161.35.70.249:3128,Elite,662,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,38.7.17.83,999,38.7.17.83:999,Elite,784,MX,Mexico,Zacapu,Internet Telefonia Y TV De Michoacan SA De CV,38.7.17.83
+http,165.22.99.36,8018,165.22.99.36:8018,Elite,1047,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,1333,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,160.19.206.28,8080,160.19.206.28:8080,Elite,1641,ID,Indonesia,Cirebon,PT CEMERLANG INTERNET INDONESIA,160.19.206.28
+http,210.76.195.233,7895,210.76.195.233:7895,Elite,1971,CN,China,Beijing,Chinese Science & Technology Network,103.172.183.76
+http,61.247.182.154,1048,61.247.182.154:1048,Elite,2078,BD,Bangladesh,Dhaka,OptiMax Communication Ltd,61.247.182.154
+http,91.107.186.23,8081,91.107.186.23:8081,Elite,2102,DE,Germany,Frankfurt Am Main,Hetzner Online AG,24.144.118.38
