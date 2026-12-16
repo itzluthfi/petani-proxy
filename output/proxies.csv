@@ -1,10 +1,18 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,225,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,161.35.70.249,3128,161.35.70.249:3128,Elite,662,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,38.7.17.83,999,38.7.17.83:999,Elite,784,MX,Mexico,Zacapu,Internet Telefonia Y TV De Michoacan SA De CV,38.7.17.83
-http,165.22.99.36,8018,165.22.99.36:8018,Elite,1047,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,1333,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,160.19.206.28,8080,160.19.206.28:8080,Elite,1641,ID,Indonesia,Cirebon,PT CEMERLANG INTERNET INDONESIA,160.19.206.28
-http,210.76.195.233,7895,210.76.195.233:7895,Elite,1971,CN,China,Beijing,Chinese Science & Technology Network,103.172.183.76
-http,61.247.182.154,1048,61.247.182.154:1048,Elite,2078,BD,Bangladesh,Dhaka,OptiMax Communication Ltd,61.247.182.154
-http,91.107.186.23,8081,91.107.186.23:8081,Elite,2102,DE,Germany,Frankfurt Am Main,Hetzner Online AG,24.144.118.38
+http,34.43.46.91,443,34.43.46.91:443,Elite,669,US,United States,Mountain View,Google LLC,34.143.62.203
+http,194.182.178.90,3128,194.182.178.90:3128,Elite,828,BG,Bulgaria,Sofia,Akenes SA,194.182.178.90
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,998,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,103.97.198.2,8080,103.97.198.2:8080,Elite,1083,ID,Indonesia,Temanggung,PT Borneo Global Persada,103.97.198.2
+http,202.165.47.90,55443,202.165.47.90:55443,Elite,1139,ID,Indonesia,North Jakarta,Circlecom,202.165.47.90
+http,171.5.20.30,8080,171.5.20.30:8080,Elite,1291,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
+http,62.201.217.243,40010,62.201.217.243:40010,Elite,1383,IQ,Iraq,Kelar,BAG,62.201.217.243
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1424,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1425,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1431,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1435,??,Unknown,-,-,102.244.78.57
+http,54.37.231.212,42313,54.37.231.212:42313,Elite,1937,FR,France,Roubaix,OVH SAS,54.37.231.212
+http,182.253.109.184,8080,182.253.109.184:8080,Elite,2168,ID,Indonesia,Semarang,Biznet Networks,182.253.109.184
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,2222,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,203.172.225.227,8080,203.172.225.227:8080,Elite,2324,TH,Thailand,Pom Prap Sattru Phai,Ministry of Education - EMISC,203.172.225.227
+http,36.37.251.137,8080,36.37.251.137:8080,Elite,2384,KH,Cambodia,Phnom Penh,"VIETTEL (CAMBODIA) PTE., LTD",36.37.251.137
+http,191.44.71.163,8080,191.44.71.163:8080,Elite,2444,NL,The Netherlands,Amsterdam,High Speed For Internet Services L.L.C,201.4.65.68
