@@ -1,18 +1,15 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,43.167.221.153,8080,43.167.221.153:8080,Elite,587,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
-http,145.220.227.18,1081,145.220.227.18:1081,Elite,674,NL,The Netherlands,Utrecht,SURFnet III d,145.220.183.29
-http,145.220.227.38,8080,145.220.227.38:8080,Elite,676,??,Unknown,-,-,145.220.183.29
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,676,NL,The Netherlands,Utrecht,SURFnet III d,145.220.183.29
-http,145.220.227.13,1081,145.220.227.13:1081,Elite,677,NL,The Netherlands,Utrecht,SURFnet III d,145.220.183.29
-http,158.180.35.21,8888,158.180.35.21:8888,Elite,700,DE,Germany,Frankfurt am Main,Oracle Corporation,45.87.212.184
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1010,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,77.42.95.221,8888,77.42.95.221:8888,Elite,1192,FI,Finland,Helsinki,Hetzner Online GmbH,84.233.199.94
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1244,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1249,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1254,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1278,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1278,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1283,??,Unknown,-,-,102.244.78.57
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,1783,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,45.198.10.27,8282,45.198.10.27:8282,Elite,2061,ID,Indonesia,Boyolali,PT Jaringan Lintas Artha,45.198.10.27
-http,110.76.147.26,1111,110.76.147.26:1111,Elite,2488,ID,Indonesia,Kutoarjo,PT Pika Media Komunika,110.76.147.150
+http,46.70.177.130,6455,46.70.177.130:6455,Elite,109,US,United States,Ashburn,Hosted Backbone,64.112.185.222
+http,46.70.165.138,5030,46.70.165.138:5030,Elite,113,US,United States,Ashburn,Hosted Backbone,64.112.185.221
+http,34.43.46.91,80,34.43.46.91:80,Elite,130,US,United States,Mountain View,Google LLC,34.143.62.203
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,170,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,161.35.70.249,3128,161.35.70.249:3128,Elite,671,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1150,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1166,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1194,??,Unknown,-,-,102.244.78.57
+http,189.46.228.84,9010,189.46.228.84:9010,Elite,1558,BR,Brazil,São Paulo,Vivo,189.46.228.84
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1702,VN,Vietnam,Dich Vong,INETACADEMY,171.228.74.101
+http,181.188.203.40,999,181.188.203.40:999,Elite,1938,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.40
+http,45.194.90.165,8080,45.194.90.165:8080,Elite,2067,IN,India,Noida,Shanxi Liyun Breeding Co,45.194.90.165
+http,190.97.252.37,999,190.97.252.37:999,Elite,2273,VE,Venezuela,Mérida,Viginet C.A,190.97.232.185
+http,201.7.31.230,8080,201.7.31.230:8080,Elite,2285,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.7.31.230
