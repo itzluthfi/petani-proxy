@@ -1,24 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,45,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,46.70.165.138,5030,46.70.165.138:5030,Elite,65,US,United States,Ashburn,Hosted Backbone,64.112.185.221
-http,46.70.177.130,6455,46.70.177.130:6455,Elite,66,US,United States,Ashburn,Hosted Backbone,64.112.185.222
-http,132.145.164.194,2192,132.145.164.194:2192,Elite,77,US,United States,Ashburn,Oracle Corporation,132.145.164.194
-http,200.110.105.25,999,200.110.105.25:999,Elite,308,MX,Mexico,Yahualica de González Gallo,Wistarip S De RL De CV,200.110.105.2
-http,145.220.227.13,1081,145.220.227.13:1081,Elite,447,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,37.187.109.70,10111,37.187.109.70:10111,Elite,576,FR,France,Roubaix,OVH SAS,37.187.109.70
-http,185.219.128.140,8080,185.219.128.140:8080,Elite,581,GB,United Kingdom,London,FlokiNET ehf,185.219.128.140
-http,192.141.165.131,999,192.141.165.131:999,Elite,994,HN,Honduras,Catacamas,Denis Javier Rodríguez Guzmán,192.141.165.131
-http,103.124.138.213,8090,103.124.138.213:8090,Elite,1327,ID,Indonesia,Pasarkemis,Global Media Data Prima,103.179.183.129
-http,124.107.170.40,8080,124.107.170.40:8080,Elite,1339,PH,Philippines,Marikina City,Philippine Long Distance Telephone Co.,124.107.170.40
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,1503,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,43.167.221.153,8080,43.167.221.153:8080,Elite,1754,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
-http,197.248.86.237,32650,197.248.86.237:32650,Elite,1757,KE,Kenya,Nairobi,Safaricom Limited,197.248.86.237
-http,181.79.57.57,8080,181.79.57.57:8080,Elite,1969,CO,Colombia,Ciudad Bolívar,IFX Corporation,181.79.57.57
-http,109.172.80.158,443,109.172.80.158:443,Elite,2080,NL,The Netherlands,Rotterdam,"RACKTECH CO., LTD.",104.28.251.182
-http,38.210.179.39,999,38.210.179.39:999,Elite,2081,MX,Mexico,Alfajayucan,Jair Lozano / Intercom Internet,38.210.179.39
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,2145,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,77.240.102.149,800,77.240.102.149:800,Elite,2244,CZ,Czechia,Prague,Druzstvo EUROSIGNAL,77.240.102.149
-http,189.90.248.95,8080,189.90.248.95:8080,Elite,2330,BR,Brazil,João Monlevade,Companhia Itabirana Telecomunicações Ltda,189.90.248.95
-http,189.46.228.84,9010,189.46.228.84:9010,Elite,2433,BR,Brazil,São Paulo,Vivo,189.46.228.84
-http,98.154.21.253,4228,98.154.21.253:4228,Elite,2438,US,United States,Whittier,Charter Communications Inc,98.154.21.253
-http,114.130.147.42,8080,114.130.147.42:8080,Elite,2444,BD,Bangladesh,Dhaka,Bangladesh Telegraph & Telephone Board,114.130.147.42
+http,46.70.165.138,5030,46.70.165.138:5030,Elite,202,US,United States,Ashburn,Hosted Backbone,64.112.185.221
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,238,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,443,34.43.46.91:443,Elite,264,US,United States,Mountain View,Google LLC,34.143.18.43
+http,34.43.46.91,80,34.43.46.91:80,Elite,301,??,Unknown,-,-,34.143.18.43
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1146,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1262,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1265,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1275,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1276,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1296,??,Unknown,-,-,102.244.78.57
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,1700,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
