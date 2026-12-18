@@ -1,19 +1,51 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,138.68.60.8,3128,138.68.60.8:3128,Elite,189,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
-http,198.199.86.11,3128,198.199.86.11:3128,Elite,358,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,139.162.78.109,8080,139.162.78.109:8080,Elite,625,JP,Japan,Tokyo,"Akamai Technologies, Inc.",139.162.78.109
-http,145.220.227.13,8080,145.220.227.13:8080,Elite,672,??,Unknown,-,-,145.220.227.13
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,675,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,145.220.227.13,1081,145.220.227.13:1081,Elite,677,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,145.220.227.23,8080,145.220.227.23:8080,Elite,677,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,725,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,161.35.70.249,80,161.35.70.249:80,Elite,825,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,187.172.50.220,999,187.172.50.220:999,Elite,897,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1018,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,171.5.20.30,8080,171.5.20.30:8080,Elite,1323,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
-http,206.135.80.78,999,206.135.80.78:999,Elite,1802,MX,Mexico,Santa Catarina Villanueva,GTT Americas,206.135.80.78
-http,103.171.240.170,8090,103.171.240.170:8090,Elite,1957,ID,Indonesia,Depok,PT Abs Multimedia Indonesia,103.171.240.170
-http,177.234.217.46,999,177.234.217.46:999,Elite,2082,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
-http,202.152.134.202,8071,202.152.134.202:8071,Elite,2290,ID,Indonesia,Yogyakarta,PT Jembatan Citra Nusantara,202.152.134.202
-http,112.211.184.62,8282,112.211.184.62:8282,Elite,2374,PH,Philippines,Porac,Philippine Long Distance Telephone Co.,112.211.184.62
-http,213.169.33.7,8001,213.169.33.7:8001,Elite,2455,BG,Bulgaria,Sofia,A1 Bulgaria EAD,213.169.33.7
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,162,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,204.13.153.61,443,204.13.153.61:443,Elite,275,US,United States,Santa Clarita,Multacom Corporation,204.13.153.59
+http,206.135.12.154,999,206.135.12.154:999,Elite,515,MX,Mexico,Ciudad Manuel Doblado,GTT Americas,206.135.12.154
+http,145.220.227.13,1081,145.220.227.13:1081,Elite,535,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
+http,145.220.227.38,8080,145.220.227.38:8080,Elite,539,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,563,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,45.167.125.63,999,45.167.125.63:999,Elite,723,CO,Colombia,Popayán,Sepcom Comunicaciones SAS,190.68.0.102
+http,209.14.113.2,999,209.14.113.2:999,Elite,733,CO,Colombia,Quebradanegra,Cogent Communications,209.14.113.2
+http,193.38.224.169,8081,193.38.224.169:8081,Elite,737,ES,Spain,Madrid,Citelia s.a.,193.38.224.169
+http,190.97.250.230,999,190.97.250.230:999,Elite,762,VE,Venezuela,Valle de La Pascua,Viginet C.A,190.97.250.230
+http,24.153.226.234,8056,24.153.226.234:8056,Elite,815,US,United States,Dallas,Charter Communications Inc,24.153.226.234
+http,45.179.200.37,999,45.179.200.37:999,Elite,825,CO,Colombia,Bogotá,NET&COM LTDA.,45.179.200.36
+http,191.102.68.203,999,191.102.68.203:999,Elite,926,CO,Colombia,Cachipay,TV AZTECA SUCURSAL COLOMBIA,201.46.124.167
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1129,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,103.178.194.95,8181,103.178.194.95:8181,Elite,1130,ID,Indonesia,Sepatan,PT Jaringan Keluarga Bersama,103.178.194.95
+http,38.226.243.145,8080,38.226.243.145:8080,Elite,1159,ID,Indonesia,Santosa,PT Putra Garsel Interkoneksi,38.226.243.145
+http,45.198.11.190,9191,45.198.11.190:9191,Elite,1175,ID,Indonesia,Colomadu,PT Jaringan Lintas Artha,45.198.10.132
+http,112.215.62.81,8080,112.215.62.81:8080,Elite,1180,ID,Indonesia,Jakarta,XL-AXIATA Tbk GSM,112.215.69.2
+http,1.20.101.20,80,1.20.101.20:80,Elite,1246,TH,Thailand,Phibun Mangsahan,TOT Public Company Limited,1.20.101.20
+http,104.36.236.101,8080,104.36.236.101:8080,Elite,1288,US,United States,Kennewick,Desert Winds Wireless,104.36.233.5
+http,171.5.20.30,8080,171.5.20.30:8080,Elite,1299,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
+http,202.58.77.73,800,202.58.77.73:800,Elite,1316,ID,Indonesia,Blitar,PT Data Buana Nusantara,202.58.72.106
+http,79.174.63.114,8081,79.174.63.114:8081,Elite,1318,RU,Russia,Odintsovo,"JSC ""Ufanet""",79.174.63.114
+http,201.7.31.179,8080,201.7.31.179:8080,Elite,1325,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.7.31.179
+http,45.194.90.165,8080,45.194.90.165:8080,Elite,1341,IN,India,Noida,Shanxi Liyun Breeding Co,45.194.90.165
+http,177.234.217.235,999,177.234.217.235:999,Elite,1434,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.92
+http,102.0.35.122,8080,102.0.35.122:8080,Elite,1510,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.35.122
+http,186.31.197.3,8080,186.31.197.3:8080,Elite,1561,CO,Colombia,Bogotá,ETB - Colombia,186.31.197.3
+http,223.205.177.16,8080,223.205.177.16:8080,Elite,1583,TH,Thailand,Pak Kret,TRIPLETNET,223.205.177.16
+http,157.15.211.48,8080,157.15.211.48:8080,Elite,1637,ID,Indonesia,Serang,PT Gaisar Teknologi Bersama,157.15.211.48
+http,152.0.42.77,8080,152.0.42.77:8080,Elite,1650,DO,Dominican Republic,Santiago de los Caballeros,Compañía Dominicana de Teléfonos S. A.,152.0.42.77
+http,62.201.217.194,8080,62.201.217.194:8080,Elite,1699,IQ,Iraq,Kelar,BAG,62.201.217.194
+http,203.150.128.37,8080,203.150.128.37:8080,Elite,1755,TH,Thailand,Vadhana,Internet Thailand Company Ltd,203.150.128.37
+http,49.147.98.150,5050,49.147.98.150:5050,Elite,1799,PH,Philippines,Bacolod City,Philippine Long Distance Telephone Co.,49.147.98.150
+http,181.78.20.11,999,181.78.20.11:999,Elite,1821,CO,Colombia,Corozal,Ufinet Panama S.A.,181.118.152.246
+http,181.78.195.136,999,181.78.195.136:999,Elite,1952,EC,Ecuador,Naranjito,Ufinet Panama S.A.,205.235.1.36
+http,131.0.120.162,9292,131.0.120.162:9292,Elite,2054,BR,Brazil,Pirapozinho,Icenet Telecomunicacoes Ltda - ME,131.0.120.162
+http,61.247.182.154,1048,61.247.182.154:1048,Elite,2114,BD,Bangladesh,Dhaka,OptiMax Communication Ltd,61.247.182.154
+http,182.53.202.218,80,182.53.202.218:80,Elite,2137,TH,Thailand,Songkhla,TOT Public Company Limited,182.53.202.218
+http,191.160.36.7,8080,191.160.36.7:8080,Elite,2146,BR,Brazil,Palmeirândia,MAXSERV COMERCIO E SERVIÇOS LTDA ME,191.160.36.7
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,2211,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,103.227.186.250,6080,103.227.186.250:6080,Elite,2226,ID,Indonesia,Banyuwangi,PT Master Star Network,103.227.187.71
+http,193.33.157.18,8080,193.33.157.18:8080,Elite,2262,SY,Syria,Aleppo,High Speed For Internet Services L.L.C,193.33.157.18
+http,180.191.21.49,8081,180.191.21.49:8081,Elite,2311,PH,Philippines,Cabanatuan City,Globe Telecom,180.191.21.49
+http,180.191.124.188,5555,180.191.124.188:5555,Elite,2372,PH,Philippines,Cagayan de Oro,Globe Telecom,49.150.25.178
+http,126.209.49.156,8082,126.209.49.156:8082,Elite,2416,PH,Philippines,Manila,Infinivan Incoporated,126.209.16.130
+http,103.181.255.202,8080,103.181.255.202:8080,Elite,2419,ID,Indonesia,Dengok,PT Giga Digital Nusantara,103.181.255.202
+http,111.68.125.34,8080,111.68.125.34:8080,Elite,2450,ID,Indonesia,Jakarta,"Varnion Technology Semesta, PT",202.56.160.230
+http,103.172.196.122,8080,103.172.196.122:8080,Elite,2460,ID,Indonesia,Pakis Krajan,CSNET,103.172.196.122
+http,190.216.163.198,999,190.216.163.198:999,Elite,2484,PE,Peru,Lima,Level 3 Peru S.A,190.216.163.198
