@@ -1,19 +1,13 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,349,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,145.220.227.13,8080,145.220.227.13:8080,Elite,663,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,665,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,673,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1032,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,103.172.70.153,9191,103.172.70.153:9191,Elite,1220,ID,Indonesia,Surakarta,AZNET,103.172.70.153
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1325,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1333,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1338,??,Unknown,-,-,102.244.78.57
-http,8.219.97.248,80,8.219.97.248:80,Elite,1341,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1345,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1359,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1387,??,Unknown,-,-,102.244.78.57
-http,43.167.221.153,8080,43.167.221.153:8080,Elite,1754,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,1768,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,187.172.50.220,999,187.172.50.220:999,Elite,1910,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,1927,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,157.10.97.185,8080,157.10.97.185:8080,Elite,2141,ID,Indonesia,Palembang,PT Lintas Jaringan Nusantara,157.10.97.185
+http,107.191.40.150,2011,107.191.40.150:2011,Elite,197,US,United States,Piscataway,The Constant Company,107.191.40.150
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,221,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,198.199.86.11,3128,198.199.86.11:3128,Elite,231,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
+http,145.220.227.38,1081,145.220.227.38:1081,Elite,555,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
+http,145.220.227.13,1081,145.220.227.13:1081,Elite,562,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
+http,145.220.227.23,1081,145.220.227.23:1081,Elite,577,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
+http,187.172.50.220,999,187.172.50.220:999,Elite,943,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1139,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,66.175.235.158,8118,66.175.235.158:8118,Elite,1401,US,United States,Sulphur Springs,IONOS SE,150.40.126.103
+http,143.42.121.126,3086,143.42.121.126:3086,Elite,1481,US,United States,Cedar Knolls,"Akamai Technologies, Inc.",5.255.117.56
+http,8.219.97.248,80,8.219.97.248:80,Elite,1566,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,1910,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
