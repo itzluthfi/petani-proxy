@@ -1,16 +1,13 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,54.39.158.138,3128,54.39.158.138:3128,Elite,311,CA,Canada,Beauharnois,OVH SAS,54.39.158.138
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,314,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,145.220.227.13,1081,145.220.227.13:1081,Elite,683,??,Unknown,-,-,145.220.227.13
-http,145.220.227.14,3128,145.220.227.14:3128,Elite,699,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.14
-http,145.220.227.13,1080,145.220.227.13:1080,Elite,726,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1341,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1394,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1411,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1416,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1418,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1421,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1454,??,Unknown,-,-,102.244.78.57
-http,45.194.3.132,8080,45.194.3.132:8080,Elite,1457,IN,India,Noida,CtrlS,45.194.3.132
-http,187.172.50.220,999,187.172.50.220:999,Elite,1555,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,2407,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,160,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,198.199.86.11,3128,198.199.86.11:3128,Elite,209,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
+http,190.94.245.234,8080,190.94.245.234:8080,Elite,452,VE,Venezuela,Caracas,IFX Networks Venezuela C.A.,190.94.245.234
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,551,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,145.220.227.13,1081,145.220.227.13:1081,Elite,705,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
+http,161.35.70.249,3128,161.35.70.249:3128,Elite,767,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,139.59.1.14,8080,139.59.1.14:8080,Elite,1115,IN,India,Bengaluru,DIGITALOCEAN,139.59.1.14
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1148,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1345,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1361,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,45.195.91.59,8080,45.195.91.59:8080,Elite,1778,IN,India,Noida,Real Time Data Services Private Limited,45.195.91.59
+http,177.234.217.46,999,177.234.217.46:999,Elite,2451,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
