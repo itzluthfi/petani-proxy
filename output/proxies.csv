@@ -1,12 +1,22 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,198.199.86.11,3128,198.199.86.11:3128,Elite,47,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,66,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,446,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,145.220.227.25,1080,145.220.227.25:1080,Elite,469,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.25
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1037,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,139.59.1.14,8080,139.59.1.14:8080,Elite,1074,IN,India,Bengaluru,DIGITALOCEAN,139.59.1.14
-http,177.234.217.83,999,177.234.217.83:999,Elite,1763,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.83
-http,187.172.122.19,999,187.172.122.19:999,Elite,1876,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.122.19
-http,195.62.50.209,8080,195.62.50.209:8080,Elite,2183,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.209
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,2217,US,United States,Seattle,Black Apple,151.243.153.157
-http,187.172.50.220,999,187.172.50.220:999,Elite,2391,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,357,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,686,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,187.172.50.220,999,187.172.50.220:999,Elite,740,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
+http,186.6.202.112,8080,186.6.202.112:8080,Elite,1016,DO,Dominican Republic,Santiago de los Caballeros,Compañía Dominicana de Teléfonos S. A.,186.6.202.112
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1020,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,160.25.54.25,7777,160.25.54.25:7777,Elite,1079,ID,Indonesia,Banjarmasin,PT Nara Borneo Pratama,160.25.54.25
+http,179.184.163.133,44443,179.184.163.133:44443,Elite,1104,BR,Brazil,Belo Horizonte,TELEFÔNICA BRASIL S.A,186.232.94.66
+http,187.172.122.19,999,187.172.122.19:999,Elite,1345,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.122.19
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1346,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,176.202.183.113,8080,176.202.183.113:8080,Elite,1435,QA,Qatar,Doha,Ooredoo-MBB,176.202.183.113
+http,77.42.95.221,8889,77.42.95.221:8889,Elite,1443,FI,Finland,Helsinki,Hetzner Online GmbH,187.13.178.237
+http,119.17.211.204,8080,119.17.211.204:8080,Elite,2043,VN,Vietnam,Hanoi,Netnam Corporation,119.17.211.204
+http,103.82.246.129,8181,103.82.246.129:8181,Elite,2059,ID,Indonesia,Ciputat,PT Master Star Network,103.82.246.129
+http,161.246.52.56,3128,161.246.52.56:3128,Elite,2071,TH,Thailand,Nong Chok,King Mongkut's Institute of Technology Ladkrabang,161.246.52.56
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,2100,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
+http,124.217.0.170,8081,124.217.0.170:8081,Elite,2112,PH,Philippines,Cebu City,Philippine Long Distance Telephone Co.,124.217.0.170
+http,165.101.43.255,8080,165.101.43.255:8080,Elite,2231,ID,Indonesia,Panaragan,PT Lintas Jaringan Nusantara,165.101.43.255
+http,180.190.76.153,8082,180.190.76.153:8082,Elite,2234,PH,Philippines,Cagayan de Oro,Globe Telecom,119.95.179.52
+http,103.98.116.13,8181,103.98.116.13:8181,Elite,2254,ID,Indonesia,Pinrang,TESOLCITYNET,103.98.116.13
+http,103.158.210.88,8090,103.158.210.88:8090,Elite,2387,ID,Indonesia,Babat,DIGITNET,202.154.18.89
+http,181.119.238.58,999,181.119.238.58:999,Elite,2462,PY,Paraguay,Yuty,Ufinet Paraguay S.A,181.119.238.58
