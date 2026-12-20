@@ -1,28 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,223,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,145.220.227.13,8080,145.220.227.13:8080,Elite,562,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,563,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,145.220.227.38,8080,145.220.227.38:8080,Elite,565,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,45.43.60.220,8080,45.43.60.220:8080,Elite,738,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,888,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,181.233.89.119,999,181.233.89.119:999,Elite,1016,VE,Venezuela,Cabimas,Colnetwork C.A.,181.233.89.119
-http,43.167.221.153,8080,43.167.221.153:8080,Elite,1028,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1129,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,138.2.217.100,8888,138.2.217.100:8888,Elite,1168,US,United States,Ashburn,Oracle Corporation,138.2.217.100
-http,187.172.50.220,999,187.172.50.220:999,Elite,1225,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
-http,102.204.151.210,8080,102.204.151.210:8080,Elite,1229,KE,Kenya,Litein,KONNEKT Smart Life LTD,102.204.151.210
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1234,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1264,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1267,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1271,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1276,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,103.160.205.12,8081,103.160.205.12:8081,Elite,1366,ID,Indonesia,Gerung,PRIME,103.160.205.12
-http,209.14.115.9,999,209.14.115.9:999,Elite,1514,CO,Colombia,Curillo,Cogent Communications,191.97.10.117
-http,177.234.217.84,999,177.234.217.84:999,Elite,1594,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.83
-http,45.189.117.198,999,45.189.117.198:999,Elite,1697,PE,Peru,Lima,Conex TV E.I.R.L.,45.189.117.198
-http,103.165.126.65,8080,103.165.126.65:8080,Elite,1776,ID,Indonesia,East Jakarta,PT iForte Global Internet,103.165.126.65
-http,38.156.145.128,999,38.156.145.128:999,Elite,1879,MX,Mexico,Naranjos,Digy Networks S.a. De C.V,204.153.206.183
-http,113.53.29.135,80,113.53.29.135:80,Elite,1916,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,113.53.29.135
-http,95.85.24.83,8118,95.85.24.83:8118,Elite,2188,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",95.85.24.83
-http,201.4.69.134,8080,201.4.69.134:8080,Elite,2354,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,201.4.69.134
-http,200.52.148.212,999,200.52.148.212:999,Elite,2450,HN,Honduras,San Pedro Sula,Redes y Telecomunicaciones,200.52.148.212
+http,198.199.86.11,3128,198.199.86.11:3128,Elite,47,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,66,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,446,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,145.220.227.25,1080,145.220.227.25:1080,Elite,469,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.25
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1037,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,139.59.1.14,8080,139.59.1.14:8080,Elite,1074,IN,India,Bengaluru,DIGITALOCEAN,139.59.1.14
+http,177.234.217.83,999,177.234.217.83:999,Elite,1763,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.83
+http,187.172.122.19,999,187.172.122.19:999,Elite,1876,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.122.19
+http,195.62.50.209,8080,195.62.50.209:8080,Elite,2183,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.209
+http,151.243.153.157,8118,151.243.153.157:8118,Elite,2217,US,United States,Seattle,Black Apple,151.243.153.157
+http,187.172.50.220,999,187.172.50.220:999,Elite,2391,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
