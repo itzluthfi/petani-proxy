@@ -1,17 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,353,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,198.199.86.11,3128,198.199.86.11:3128,Elite,498,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,691,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,700,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,145.220.227.23,8080,145.220.227.23:8080,Elite,701,??,Unknown,-,-,145.220.227.23
-http,161.35.70.249,3128,161.35.70.249:3128,Elite,834,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,145.220.227.18,1081,145.220.227.18:1081,Elite,857,??,Unknown,-,-,145.220.227.18
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1326,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1328,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1330,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1331,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1340,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8090,102.244.78.61:8090,Elite,1355,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1482,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,195.226.213.254,8888,195.226.213.254:8888,Elite,2165,UA,Ukraine,Fontanka,Private Enterprise KTV AIDA,195.226.213.254
-http,45.245.208.180,8080,45.245.208.180:8080,Elite,2232,EG,Egypt,Cairo,LINKdotNET AS number,45.245.208.180
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,166,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,190.94.245.234,8080,190.94.245.234:8080,Elite,455,VE,Venezuela,Caracas,IFX Networks Venezuela C.A.,190.94.245.234
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,548,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,145.220.227.13,1081,145.220.227.13:1081,Elite,550,??,Unknown,-,-,145.220.227.13
+http,145.220.227.23,8080,145.220.227.23:8080,Elite,552,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
+http,145.220.227.38,1081,145.220.227.38:1081,Elite,573,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
+http,145.220.227.13,1080,145.220.227.13:1080,Elite,588,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1270,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,64.76.73.131,999,64.76.73.131:999,Elite,1726,PE,Peru,Lima,Fiberlink E.I.R.L.,64.76.73.131
+http,49.151.182.69,8082,49.151.182.69:8082,Elite,2037,PH,Philippines,Clark Freeport Zone,Philippine Long Distance Telephone Co.,49.151.182.69
+http,200.126.94.179,999,200.126.94.179:999,Elite,2065,CL,Chile,Quirihue,Telefonica del Sur S.A.,200.126.94.179
