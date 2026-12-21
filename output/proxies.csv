@@ -1,29 +1,17 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,305,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,646,??,Unknown,-,-,145.220.227.18
-http,145.220.227.18,1081,145.220.227.18:1081,Elite,649,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,656,??,Unknown,-,-,145.220.227.38
-http,145.220.227.38,8080,145.220.227.38:8080,Elite,664,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,145.220.227.13,1081,145.220.227.13:1081,Elite,686,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,43.167.221.153,8080,43.167.221.153:8080,Elite,764,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,858,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,103.76.91.108,8080,103.76.91.108:8080,Elite,978,ID,Indonesia,Bekasi,PT Kampung Dua Net,103.76.91.108
-http,179.48.25.1,8097,179.48.25.1:8097,Elite,990,BR,Brazil,Timon,Viana Telecom LTDA,179.48.26.14
-http,160.22.223.11,8097,160.22.223.11:8097,Elite,1012,ID,Indonesia,Purbalingga,PT Juara Network Tegal,160.22.223.15
-http,36.50.56.109,8080,36.50.56.109:8080,Elite,1078,ID,Indonesia,Batang,PT Andromega Data Nusantara,36.50.57.106
-http,113.53.29.48,80,113.53.29.48:80,Elite,1169,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,113.53.29.48
-http,37.187.109.70,10111,37.187.109.70:10111,Elite,1214,FR,France,Roubaix,OVH SAS,37.187.109.70
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,1250,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1374,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1406,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1415,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,197.248.30.109,8080,197.248.30.109:8080,Elite,1416,KE,Kenya,Nairobi,Safaricom Limited,197.248.30.109
-http,45.195.105.20,8080,45.195.105.20:8080,Elite,1450,IN,India,Mumbai,Real Time Data Services Private Limited,45.195.105.20
-http,45.194.2.104,8080,45.194.2.104:8080,Elite,1521,IN,India,Noida,Infinivan Inc,45.194.2.104
-http,157.100.63.247,999,157.100.63.247:999,Elite,1584,EC,Ecuador,Quito,Ufinet Panama S.A.,157.100.63.247
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,1752,US,United States,Seattle,Black Apple,151.243.153.157
-http,187.172.122.19,999,187.172.122.19:999,Elite,1807,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.122.19
-http,203.96.224.95,8080,203.96.224.95:8080,Elite,2049,BD,Bangladesh,Ashuganj City,IP Communications Limited,203.96.224.83
-http,13.143.240.243,999,13.143.240.243:999,Elite,2156,VE,Venezuela,Maracaibo,MARATEL CA,13.143.240.243
-http,180.190.76.153,8082,180.190.76.153:8082,Elite,2167,PH,Philippines,Cagayan de Oro,Globe Telecom,180.190.76.153
-http,107.191.40.150,2011,107.191.40.150:2011,Elite,2324,US,United States,Piscataway,The Constant Company,107.191.40.150
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,353,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,198.199.86.11,3128,198.199.86.11:3128,Elite,498,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
+http,145.220.227.23,1081,145.220.227.23:1081,Elite,691,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,700,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,145.220.227.23,8080,145.220.227.23:8080,Elite,701,??,Unknown,-,-,145.220.227.23
+http,161.35.70.249,3128,161.35.70.249:3128,Elite,834,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,145.220.227.18,1081,145.220.227.18:1081,Elite,857,??,Unknown,-,-,145.220.227.18
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1326,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1328,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1330,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1331,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1340,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8090,102.244.78.61:8090,Elite,1355,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1482,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,195.226.213.254,8888,195.226.213.254:8888,Elite,2165,UA,Ukraine,Fontanka,Private Enterprise KTV AIDA,195.226.213.254
+http,45.245.208.180,8080,45.245.208.180:8080,Elite,2232,EG,Egypt,Cairo,LINKdotNET AS number,45.245.208.180
