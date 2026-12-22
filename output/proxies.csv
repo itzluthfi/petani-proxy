@@ -1,12 +1,27 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,166,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,190.94.245.234,8080,190.94.245.234:8080,Elite,455,VE,Venezuela,Caracas,IFX Networks Venezuela C.A.,190.94.245.234
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,548,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,145.220.227.13,1081,145.220.227.13:1081,Elite,550,??,Unknown,-,-,145.220.227.13
-http,145.220.227.23,8080,145.220.227.23:8080,Elite,552,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,573,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,145.220.227.13,1080,145.220.227.13:1080,Elite,588,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1270,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,64.76.73.131,999,64.76.73.131:999,Elite,1726,PE,Peru,Lima,Fiberlink E.I.R.L.,64.76.73.131
-http,49.151.182.69,8082,49.151.182.69:8082,Elite,2037,PH,Philippines,Clark Freeport Zone,Philippine Long Distance Telephone Co.,49.151.182.69
-http,200.126.94.179,999,200.126.94.179:999,Elite,2065,CL,Chile,Quirihue,Telefonica del Sur S.A.,200.126.94.179
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,62,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,145.220.227.13,1081,145.220.227.13:1081,Elite,467,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
+http,145.220.227.18,1081,145.220.227.18:1081,Elite,470,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,145.220.227.38,8080,145.220.227.38:8080,Elite,485,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
+http,191.102.109.113,999,191.102.109.113:999,Elite,544,CO,Colombia,Quibdó,TV AZTECA SUCURSAL COLOMBIA,190.121.136.164
+http,69.171.214.128,999,69.171.214.128:999,Elite,642,MX,Mexico,Cortazar,Ipxo LLC,69.171.214.138
+http,12.218.209.130,53281,12.218.209.130:53281,Elite,858,US,United States,San Jose,"AT&T Enterprises, LLC",12.218.209.130
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1176,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.211.147.161,8080,102.211.147.161:8080,Elite,1178,KE,Kenya,Nairobi,Unwired Communications Ltd,102.211.147.145
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1196,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,122.252.225.148,8080,122.252.225.148:8080,Elite,1201,IN,India,Tirupati,RailTel Corporation of India Ltd.,14.139.187.12
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1209,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1215,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1234,??,Unknown,-,-,102.244.78.57
+http,103.18.78.229,8080,103.18.78.229:8080,Elite,1301,ID,Indonesia,Bogor,PT Usaha Adi Sanggoro,103.18.78.229
+http,113.53.29.48,80,113.53.29.48:80,Elite,1341,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,113.53.29.48
+http,157.15.139.55,8090,157.15.139.55:8090,Elite,1438,ID,Indonesia,Purworejo,PT Ring Media Nusantara,157.15.139.55
+http,103.179.84.185,8089,103.179.84.185:8089,Elite,1481,ID,Indonesia,Boyolali,PT CYB Media Group,103.179.84.185
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1610,VN,Vietnam,Dich Vong,INETACADEMY,115.72.116.35
+http,103.88.90.30,8080,103.88.90.30:8080,Elite,1751,ID,Indonesia,Malang,PT Paket Switch Bersama,103.88.90.30
+http,165.99.150.24,8080,165.99.150.24:8080,Elite,1769,ID,Indonesia,Temanggung,PT BAGUS CITRA PERSADA UTAMA,121.101.134.181
+http,49.145.55.150,5050,49.145.55.150:5050,Elite,1978,PH,Philippines,Mandaue City,Philippine Long Distance Telephone Co.,49.145.55.150
+http,103.227.24.35,8080,103.227.24.35:8080,Elite,1997,ID,Indonesia,Nganjuk,PT Sumber Data Indonesia,103.227.24.35
+http,195.34.91.67,8080,195.34.91.67:8080,Elite,2033,UA,Ukraine,Kyiv,Modus-Global LLC,195.34.91.67
+http,49.149.28.3,8082,49.149.28.3:8082,Elite,2131,PH,Philippines,Cagayan de Oro,Philippine Long Distance Telephone Co.,49.149.28.3
+http,180.191.153.2,2222,180.191.153.2:2222,Elite,2277,PH,Philippines,Makati City,Globe Telecom,180.191.233.218
