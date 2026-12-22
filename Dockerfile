@@ -30,5 +30,5 @@ EXPOSE 8888
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
   CMD curl -f http://127.0.0.1:8888/api/status || exit 1
 
-# Default command: run rotating proxy gateway
-CMD ["python", "main.py", "--gateway", "--port", "8888", "--background"]
+# Default command: run 24/7 resilient gateway with auto-healer on port 8888
+CMD ["python", "main.py", "--daemon-gateway"]
