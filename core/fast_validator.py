@@ -59,6 +59,35 @@ FAST_SOURCES = {
 
 DEFAULT_TEST_TARGET = "http://api.ipify.org?format=json"
 
+# Southeast Asia (ISO 3166-1 alpha-2): ID SG MY TH VN PH BN MM KH LA TL
+SEA_COUNTRY_CODES = ("ID", "SG", "MY", "TH", "VN", "PH", "BN", "MM", "KH", "LA", "TL")
+_REGION_PRESETS = {"SEA": SEA_COUNTRY_CODES}
+
+
+def parse_country_filter(value: Optional[str]) -> Optional[List[str]]:
+    """
+    @purpose Normalize a country filter expression into ISO alpha-2 codes.
+    @param value None/empty -> None; "SEA" expands to SEA_COUNTRY_CODES; comma/semicolon separated codes otherwise.
+    @returns Sorted unique codes, or None when no filter was requested.
+    @throws ValueError When a token is neither "SEA" nor a 2-letter alphabetic code.
+    """
+    if not value:
+        return None
+    codes = set()
+    for token in str(value).replace(";", ",").split(","):
+        token = token.strip().upper()
+        if not token:
+            continue
+        if token in _REGION_PRESETS:
+            codes.update(_REGION_PRESETS[token])
+        elif len(token) == 2 and token.isalpha():
+            codes.add(token)
+        else:
+            raise ValueError(
+                f"Invalid country filter token {token!r}: use ISO alpha-2 codes (e.g. ID,SG) or SEA"
+            )
+    return sorted(codes) or None
+
 async def fetch_feed(session: aiohttp.ClientSession, url: str, protocol: str) -> List[Dict[str, Any]]:
     try:
         async with session.get(url, timeout=aiohttp.ClientTimeout(total=6)) as resp:
@@ -249,8 +278,20 @@ async def run_fast_harvester_async(
     batch_size: int = 400,
     protocols: Optional[List[str]] = None,
     sync_db: bool = True,
-    output_file: Optional[str] = None
+    output_file: Optional[str] = None,
+    country_filter: Optional[List[str]] = None
 ) -> List[Dict[str, Any]]:
+    """
+    @purpose Download public proxy feeds, validate latency/connectivity, optionally keep only allowed countries.
+    @param country_filter ISO alpha-2 codes; None reads GATEWAY_COUNTRY (SEA alias supported); empty means no filter.
+    @returns Verified proxies sorted by latency; GeoIP-enriched when a filter is active.
+    @throws ValueError When the filter contains an invalid token.
+    @invariants Stops once at least `target_count` accepted proxies are found (one batch may overshoot); <=1 GeoIP batch lookup per validation batch; only allowed countries remain in the pool.
+    """
+    if country_filter is None:
+        country_filter = os.environ.get("GATEWAY_COUNTRY")
+    allowed = parse_country_filter(country_filter) if isinstance(country_filter, str) else country_filter
+    allowed = {c.upper() for c in allowed} if allowed else None
     t0 = time.time()
     print("\n⚡ [FAST HARVESTER] Mengunduh feed proxy publik...")
     candidates = await harvest_raw_candidates(protocols=protocols)
@@ -260,7 +301,8 @@ async def run_fast_harvester_async(
         print("❌ Tidak ada kandidat ditemukan.")
         return []
 
-    print(f"🚀 Memulai testing paralel (Filter: Latency <= {max_latency_ms}ms, Target: {target_count} proxy)...")
+    filter_hint = f" | Negara: {','.join(sorted(allowed))}" if allowed else ""
+    print(f"🚀 Memulai testing paralel (Filter: Latency <= {max_latency_ms}ms, Target: {target_count} proxy{filter_hint})...")
     semaphore = asyncio.Semaphore(max_workers)
     live_proxies: List[Dict[str, Any]] = []
 
@@ -271,22 +313,36 @@ async def run_fast_harvester_async(
     async with aiohttp.ClientSession(connector=connector) as session:
         for i in range(0, len(candidates), batch_size):
             batch = candidates[i:i + batch_size]
+            before = len(live_proxies)
+            # When filtering, over-collect each batch because most live proxies will be discarded by country.
+            batch_goal = target_count if not allowed else len(live_proxies) + max(target_count * 2, 10)
             await validate_batch(
                 session=session,
                 candidates=batch,
                 semaphore=semaphore,
                 max_latency_ms=max_latency_ms,
-                target_count=target_count,
+                target_count=batch_goal,
                 test_target=DEFAULT_TEST_TARGET,
                 live_list=live_proxies,
                 on_live=on_live
             )
+            if allowed:
+                new_live = live_proxies[before:]
+                if new_live:
+                    from core.checker import batch_enrich_geoip
+                    batch_enrich_geoip(new_live)
+                live_proxies[:] = [
+                    p for p in live_proxies
+                    if (p.get("country_code") or "").upper() in allowed
+                ]
             if len(live_proxies) >= target_count:
                 break
 
     live_proxies.sort(key=lambda x: x["latency_ms"])
     elapsed = round(time.time() - t0, 2)
     print(f"\n🎉 Panen selesai dalam {elapsed} detik! Ditemukan {len(live_proxies)} proxy ultra-fast.")
+    if allowed and len(live_proxies) < target_count:
+        print(f"⚠️ Hanya {len(live_proxies)} proxy {','.join(sorted(allowed))} yang lolos; longgarkan GATEWAY_COUNTRY atau naikkan --max-latency bila perlu.")
 
     if not output_file:
         base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -309,14 +365,22 @@ def run_fast_harvester(
     max_latency_ms: int = 350,
     target_count: int = 15,
     max_workers: int = 200,
-    sync_db: bool = True
+    sync_db: bool = True,
+    country_filter: Optional[List[str]] = None
 ) -> List[Dict[str, Any]]:
+    """
+    @purpose Synchronous entry point for the fast harvester.
+    @param country_filter ISO alpha-2 codes; None falls back to GATEWAY_COUNTRY; empty means no filter.
+    @returns Verified proxies sorted by latency.
+    @throws ValueError When the country filter contains an invalid token.
+    """
     return asyncio.run(
         run_fast_harvester_async(
             max_latency_ms=max_latency_ms,
             target_count=target_count,
             max_workers=max_workers,
-            sync_db=sync_db
+            sync_db=sync_db,
+            country_filter=country_filter
         )
     )
 

@@ -1,0 +1,6 @@
+.git
+.env
+.env.local
+.agent
+__pycache__/
+*.py[cod]
