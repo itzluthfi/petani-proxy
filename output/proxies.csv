@@ -1,26 +1,25 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,225,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,34.105.252.3,3128,34.105.252.3:3128,Elite,616,GB,United Kingdom,London,Google LLC,34.105.164.240
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,635,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,145.220.227.38,8080,145.220.227.38:8080,Elite,651,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,984,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,160.19.16.148,8181,160.19.16.148:8181,Elite,1141,ID,Indonesia,Tanjungbalai,PT Media Balai Nusa,160.19.16.148
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1302,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1333,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1360,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1375,??,Unknown,-,-,102.244.78.57
-http,160.19.18.121,8080,160.19.18.121:8080,Elite,1440,ID,Indonesia,Kresek,PT Indo Telemedia Solusi,160.19.18.121
-http,193.33.157.24,8080,193.33.157.24:8080,Elite,1540,SY,Syria,Aleppo,High Speed For Internet Services L.L.C,193.33.157.24
-http,177.234.211.63,999,177.234.211.63:999,Elite,1668,EC,Ecuador,Naranjal,VUELATECHNOLOGY,177.234.211.39
-http,38.188.63.195,8080,38.188.63.195:8080,Elite,1689,ID,Indonesia,Margasari,PT Nesta Indo Media,38.188.63.195
-http,191.44.71.249,8080,191.44.71.249:8080,Elite,1728,NL,The Netherlands,Amsterdam,High Speed For Internet Services L.L.C,191.44.71.249
-http,102.0.35.228,8080,102.0.35.228:8080,Elite,1941,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.35.228
-http,191.36.128.66,8080,191.36.128.66:8080,Elite,1979,BR,Brazil,São Paulo,Netfi serviços de comunicações ltda epp,191.36.128.62
-http,103.76.91.108,8080,103.76.91.108:8080,Elite,2103,ID,Indonesia,Bekasi,PT Kampung Dua Net,103.76.91.108
-http,103.153.134.62,1111,103.153.134.62:1111,Elite,2141,ID,Indonesia,Cikupa,WMINET,103.153.134.62
-http,152.231.29.36,999,152.231.29.36:999,Elite,2148,CO,Colombia,Cali,Ufinet Panama S.A.,152.231.29.34
-http,38.121.212.134,999,38.121.212.134:999,Elite,2151,VE,Venezuela,Caracas,Cogent Communications,38.121.212.134
-http,103.140.167.232,8080,103.140.167.232:8080,Elite,2170,BD,Bangladesh,Sonargaon,Access Communication,103.140.167.237
-http,180.180.156.117,80,180.180.156.117:80,Elite,2293,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,180.180.156.117
-http,38.103.250.121,8080,38.103.250.121:8080,Elite,2339,ID,Indonesia,Kudus,PT Erajaya Telco Indonesia / Eratel /Eratelindo,38.103.250.121
-http,190.104.35.30,8081,190.104.35.30:8081,Elite,2464,AR,Argentina,Santos Lugares,Jumpnet Soluciones de Internet S.R.L.,190.104.35.30
+http,172.252.125.10,80,172.252.125.10:80,Elite,257,UA,Ukraine,Kiev,2E TELEKOMUNIKASYON LTD STI,172.252.125.10
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,414,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,43.167.221.153,8080,43.167.221.153:8080,Elite,693,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
+http,45.177.147.153,999,45.177.147.153:999,Elite,798,AR,Argentina,General Rodriguez,Netlatin S.R.L.,45.177.147.152
+http,198.46.190.59,5050,198.46.190.59:5050,Elite,1097,US,United States,Dallas,HostPapa,198.46.190.59
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1184,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,180.190.76.153,8082,180.190.76.153:8082,Elite,1225,PH,Philippines,Cagayan de Oro,Globe Telecom,180.190.76.153
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1240,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1256,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1263,??,Unknown,-,-,102.244.78.57
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1281,VN,Vietnam,Dich Vong,INETACADEMY,116.101.130.221
+http,171.5.20.30,8080,171.5.20.30:8080,Elite,1321,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
+http,195.13.182.211,20612,195.13.182.211:20612,Elite,1433,LV,Latvia,Riga,SIA Tet,195.13.182.211
+http,186.33.45.196,8080,186.33.45.196:8080,Elite,1592,EC,Ecuador,Latacunga,Ufinet Panama S.A.,186.33.45.196
+http,122.54.226.216,8082,122.54.226.216:8082,Elite,1732,PH,Philippines,Pasay,Philippine Long Distance Telephone Co.,122.54.226.216
+http,102.204.151.210,8080,102.204.151.210:8080,Elite,1896,KE,Kenya,Litein,KONNEKT Smart Life LTD,102.204.151.210
+http,38.41.0.60,11201,38.41.0.60:11201,Elite,2024,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
+http,131.221.65.109,8090,131.221.65.109:8090,Elite,2091,AR,Argentina,San Miguel de Tucumán,Level Seven SRL,131.221.65.109
+http,121.101.130.135,8181,121.101.130.135:8181,Elite,2138,ID,Indonesia,Temanggung,PT SELARAS CITRA TERABIT,121.101.130.135
+http,38.194.250.66,999,38.194.250.66:999,Elite,2224,MX,Mexico,Comonfort,Cogent Communications,38.194.250.66
+http,181.129.16.218,8080,181.129.16.218:8080,Elite,2368,CO,Colombia,Medellín,EPM Telecomunicaciones S.A. E.S.P.,181.129.16.218
+http,118.179.179.110,8080,118.179.179.110:8080,Elite,2370,BD,Bangladesh,Dhaka,AmberIT Limited,118.179.179.110
+http,38.158.83.65,999,38.158.83.65:999,Elite,2460,PE,Peru,Arequipa,Fiberred SAC,38.158.82.160
+http,109.172.80.158,443,109.172.80.158:443,Elite,2474,NL,The Netherlands,Rotterdam,"RACKTECH CO., LTD.",104.28.219.182
