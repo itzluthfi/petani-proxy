@@ -1,12 +1,9 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,225,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,198.199.86.11,3128,198.199.86.11:3128,Elite,253,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,34.105.252.3,3128,34.105.252.3:3128,Elite,620,GB,United Kingdom,London,Google LLC,34.105.164.240
-http,124.107.143.118,8082,124.107.143.118:8082,Elite,1025,PH,Philippines,Manila,Philippine Long Distance Telephone Co.,124.107.143.118
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1091,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,1160,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,95.211.153.77,2346,95.211.153.77:2346,Elite,1198,NL,The Netherlands,Haarlem,LeaseWeb Netherlands B.V.,95.211.153.77
-http,177.234.217.43,999,177.234.217.43:999,Elite,1480,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
-http,187.19.200.121,8080,187.19.200.121:8080,Elite,1771,BR,Brazil,Carapicuíba,Brisanet Servicos De Telecomunicacoes S.A,187.19.200.121
-http,181.188.203.40,999,181.188.203.40:999,Elite,1823,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.40
-http,181.78.195.136,999,181.78.195.136:999,Elite,1904,EC,Ecuador,Naranjito,Ufinet Panama S.A.,205.235.1.36
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1095,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1213,VN,Vietnam,Dich Vong,INETACADEMY,1.55.194.149
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1387,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1405,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1418,??,Unknown,-,-,102.244.78.57
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,1456,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,201.77.108.25,999,201.77.108.25:999,Elite,1962,MX,Mexico,Ciudad Jimenez,Raul Duarte Urita,201.77.108.80
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,2192,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
