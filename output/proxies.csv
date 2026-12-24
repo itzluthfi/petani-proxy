@@ -1,25 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,446,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,615,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,797,US,United States,Seattle,Black Apple,151.243.153.157
-http,95.211.153.77,2346,95.211.153.77:2346,Elite,799,NL,The Netherlands,Haarlem,LeaseWeb Netherlands B.V.,95.211.153.77
-http,79.106.165.246,8989,79.106.165.246:8989,Elite,841,AL,Albania,Tirana,TEST0629,79.106.165.246
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,1089,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1139,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1159,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1160,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1162,??,Unknown,-,-,102.244.78.57
-http,38.7.17.83,999,38.7.17.83:999,Elite,1220,MX,Mexico,Zacapu,Internet Telefonia Y TV De Michoacan SA De CV,38.7.17.83
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,1259,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,38.210.201.192,999,38.210.201.192:999,Elite,1402,MX,Mexico,Aguascalientes,Cogent Communications,38.210.201.214
-http,190.97.247.34,999,190.97.247.34:999,Elite,1527,VE,Venezuela,Barinas,Viginet C.A,190.97.247.37
-http,186.96.160.220,999,186.96.160.220:999,Elite,1549,MX,Mexico,Culiacán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",186.96.160.220
-http,148.230.227.72,999,148.230.227.72:999,Elite,1664,MX,Mexico,Tlalnepantla,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",148.230.227.72
-http,154.201.127.46,8080,154.201.127.46:8080,Elite,1739,IN,India,Noida,Real Time Data Services Private Limited,154.201.127.46
-http,190.116.183.178,999,190.116.183.178:999,Elite,1787,PE,Peru,Chiclayo,America Movil Peru S.A.C.,190.116.183.177
-http,181.79.170.57,999,181.79.170.57:999,Elite,1947,GT,Guatemala,Guatemala City,Ufinet Panama S.A.,181.79.170.57
-http,181.119.177.229,999,181.119.177.229:999,Elite,1993,GT,Guatemala,Santa Eulalia,Ufinet Panama S.A.,190.149.186.43
-http,193.19.190.59,8095,193.19.190.59:8095,Elite,2039,RU,Russia,Voronezh,Voronezh Telecom LLC,193.19.190.59
-http,201.165.187.252,999,201.165.187.252:999,Elite,2108,MX,Mexico,Las Margaritas,"Mega Cable, S.A. de C.V.",201.165.187.252
-http,190.94.199.241,999,190.94.199.241:999,Elite,2411,VE,Venezuela,Caracas,IFX Networks Venezuela C.A.,45.168.174.204
-http,181.13.221.155,999,181.13.221.155:999,Elite,2471,AR,Argentina,Sachayoj,Telecom Argentina S.A.,181.13.221.154
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,186,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,20.46.182.95,8080,20.46.182.95:8080,Elite,732,JP,Japan,Tokyo,Microsoft Corporation,20.46.182.95
+http,165.22.99.36,8017,165.22.99.36:8017,Elite,1145,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1246,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1267,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1274,??,Unknown,-,-,102.244.78.57
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1513,VN,Vietnam,Dich Vong,INETACADEMY,116.111.220.110
+http,195.226.213.254,8888,195.226.213.254:8888,Elite,1927,UA,Ukraine,Fontanka,Private Enterprise KTV AIDA,195.226.213.254
+http,121.241.64.115,8080,121.241.64.115:8080,Elite,2475,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
