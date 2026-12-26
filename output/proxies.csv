@@ -1,13 +1,19 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,153,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,532,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,20.46.182.95,8080,20.46.182.95:8080,Elite,721,JP,Japan,Tokyo,Microsoft Corporation,20.46.182.95
-http,201.87.250.16,5050,201.87.250.16:5050,Elite,898,BR,Brazil,Brasília,Allrede Telecom Ltda,201.87.250.16
-http,187.249.158.195,999,187.249.158.195:999,Elite,959,MX,Mexico,Comalcalco,Transtelco Inc,187.249.158.194
-http,43.160.246.6,8888,43.160.246.6:8888,Elite,1034,SG,Singapore,Singapore,Shenzhen Tencent Computer Systems Company Limited,43.160.246.6
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1244,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1250,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1266,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1269,??,Unknown,-,-,102.244.78.57
-http,45.194.3.132,8080,45.194.3.132:8080,Elite,1971,IN,India,Noida,CtrlS,45.194.3.132
-http,204.186.254.106,8080,204.186.254.106:8080,Elite,2455,US,United States,Phillipsburg,PenTeleData Inc,204.186.254.106
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,172,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,109.172.80.158,443,109.172.80.158:443,Elite,966,NL,The Netherlands,Rotterdam,"RACKTECH CO., LTD.",104.28.219.181
+http,165.22.99.36,8015,165.22.99.36:8015,Elite,1136,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,103.86.117.222,8080,103.86.117.222:8080,Elite,1198,ID,Indonesia,Lenteng,PT Link Data Sumber Barokah,103.86.116.234
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1234,??,Unknown,-,-,102.244.78.57
+http,77.42.95.221,8888,77.42.95.221:8888,Elite,1281,FI,Finland,Helsinki,Hetzner Online GmbH,187.13.181.175
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1282,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1295,??,Unknown,-,-,102.244.78.57
+http,1.20.101.35,80,1.20.101.35:80,Elite,1301,TH,Thailand,Phibun Mangsahan,TOT Public Company Limited,1.20.101.35
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1324,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,8.219.97.248,80,8.219.97.248:80,Elite,1432,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,14.241.133.207,8080,14.241.133.207:8080,Elite,1713,VN,Vietnam,Ho Chi Minh City,VNPT,14.241.133.207
+http,197.248.86.237,32650,197.248.86.237:32650,Elite,1782,KE,Kenya,Nairobi,Safaricom Limited,197.248.86.237
+http,210.8.69.106,808,210.8.69.106:808,Elite,2068,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.106
+http,116.80.45.139,6000,116.80.45.139:6000,Elite,2084,JP,Japan,Shinjuku,InfoSphere,116.80.45.139
+http,59.153.82.236,8080,59.153.82.236:8080,Elite,2176,ID,Indonesia,North Jakarta,ATSINDO,59.153.82.236
+http,181.37.240.89,999,181.37.240.89:999,Elite,2323,DO,Dominican Republic,Santo Domingo,Altice Dominicana S.A.,181.37.240.89
+http,191.102.68.203,999,191.102.68.203:999,Elite,2456,CO,Colombia,Cachipay,TV AZTECA SUCURSAL COLOMBIA,201.46.124.167
