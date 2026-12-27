@@ -1,19 +1,9 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
 http,20.98.234.24,8080,20.98.234.24:8080,Elite,57,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,442,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,94.130.195.125,8080,94.130.195.125:8080,Elite,496,DE,Germany,Nuremberg,Hetzner Online GmbH,94.130.195.125
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,986,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,88.87.6.135,3030,88.87.6.135:3030,Elite,1064,BG,Bulgaria,Dryanovo,Telnet Limited,88.87.6.135
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1133,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1178,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1192,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1197,??,Unknown,-,-,102.244.78.57
-http,45.229.17.73,999,45.229.17.73:999,Elite,1379,EC,Ecuador,Echeandia,Turbonet S.A.,45.229.17.73
-http,62.220.129.81,8080,62.220.129.81:8080,Elite,1383,CH,Switzerland,Lausanne,"Saitis Network, N.Desir",62.220.129.81
-http,121.241.64.115,8080,121.241.64.115:8080,Elite,1385,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
-http,45.194.90.194,8080,45.194.90.194:8080,Elite,1514,IN,India,Noida,Shanxi Liyun Breeding Co,45.194.90.194
-http,45.194.3.132,8080,45.194.3.132:8080,Elite,1621,IN,India,Noida,CtrlS,45.194.3.132
-http,45.65.227.97,999,45.65.227.97:999,Elite,2069,AR,Argentina,Buenos Aires,Solution LAN S.A,45.65.227.97
-http,190.120.180.9,999,190.120.180.9:999,Elite,2248,AR,Argentina,Quilmes,Coseidi S.A.,190.120.180.0
-http,170.78.208.28,999,170.78.208.28:999,Elite,2285,MX,Mexico,San Juan del Río,Wantelco SAS de CV,170.78.208.28
-http,101.255.104.54,8080,101.255.104.54:8080,Elite,2473,ID,Indonesia,West Jakarta,PT Remala Abadi,101.255.104.54
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1157,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1160,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1166,??,Unknown,-,-,102.244.78.57
+http,103.14.111.188,8080,103.14.111.188:8080,Elite,1248,ID,Indonesia,Jakarta,PT Asia Teknologi Solusi,103.14.111.188
+http,77.42.95.221,8888,77.42.95.221:8888,Elite,1467,FI,Finland,Helsinki,Hetzner Online GmbH,209.46.1.99
+http,191.44.71.249,8080,191.44.71.249:8080,Elite,1647,NL,The Netherlands,Amsterdam,High Speed For Internet Services L.L.C,191.44.71.249
+http,163.223.118.99,8087,163.223.118.99:8087,Elite,2491,ID,Indonesia,Dumai,PT Dra Net Solution,163.223.118.38
