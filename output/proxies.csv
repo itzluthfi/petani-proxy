@@ -1,12 +1,16 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,48,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,176.111.37.5,39811,176.111.37.5:39811,Elite,553,HK,Hong Kong,Tsim Sha Tsui,Cogento Backbone Limited,176.111.37.5
-http,78.131.59.191,8080,78.131.59.191:8080,Elite,981,HU,Hungary,Budapest,DIGI,78.131.59.191
-http,165.22.99.36,8018,165.22.99.36:8018,Elite,1131,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
-http,165.22.99.36,8017,165.22.99.36:8017,Elite,1132,??,Unknown,-,-,165.22.99.36
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,1243,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,103.82.20.76,8080,103.82.20.76:8080,Elite,1566,VN,Vietnam,Dich Vong,INETACADEMY,27.78.113.182
-http,8.219.97.248,80,8.219.97.248:80,Elite,1823,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,110.74.195.34,25,110.74.195.34:25,Elite,2025,KH,Cambodia,Phnom Penh,"EZECOM CO., LTD.",110.74.195.34
-http,191.44.71.42,9999,191.44.71.42:9999,Elite,2131,NL,The Netherlands,Amsterdam,High Speed For Internet Services L.L.C,201.7.31.198
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,2480,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,63.151.67.7,8080,63.151.67.7:8080,Elite,332,US,United States,Steamboat Springs,CenturyLink Communications,63.151.67.7
+http,161.35.70.249,8080,161.35.70.249:8080,Elite,484,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,190.26.255.30,999,190.26.255.30:999,Elite,1238,CO,Colombia,Bogotá,ETB - Colombia,190.26.255.30
+http,103.82.246.21,6080,103.82.246.21:6080,Elite,1333,ID,Indonesia,Segorotambak,PT Master Star Network,103.82.246.21
+http,200.76.169.41,999,200.76.169.41:999,Elite,1434,MX,Mexico,Valle Hermoso,"Alestra, S. de R.L. de C.V.",206.135.24.10
+http,191.103.219.225,48612,191.103.219.225:48612,Elite,1598,CO,Colombia,Betulia,EPM Telecomunicaciones S.A. E.S.P.,191.103.219.225
+http,144.79.37.212,8080,144.79.37.212:8080,Elite,1884,ID,Indonesia,Lubuk Pakam,PT Netindo Persada Nusantara,144.79.37.212
+http,201.7.31.122,8080,201.7.31.122:8080,Elite,1937,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.7.31.122
+http,195.226.213.254,8888,195.226.213.254:8888,Elite,2055,UA,Ukraine,Fontanka,Private Enterprise KTV AIDA,195.226.213.254
+http,116.80.49.77,6000,116.80.49.77:6000,Elite,2144,JP,Japan,Shinjuku,InfoSphere,116.80.49.77
+http,157.15.211.48,8080,157.15.211.48:8080,Elite,2226,ID,Indonesia,Serang,PT Gaisar Teknologi Bersama,157.15.211.48
+http,45.175.139.26,999,45.175.139.26:999,Elite,2327,CO,Colombia,Don Matías,Servycom Colombia S.A.S,45.175.139.26
+http,206.135.80.194,999,206.135.80.194:999,Elite,2361,MX,Mexico,Santa Catarina Villanueva,GTT Americas,206.135.80.194
+http,190.131.205.147,999,190.131.205.147:999,Elite,2485,CO,Colombia,Cartagena,Liberty Networks De Colombia S.A.S,190.131.205.147
+http,36.64.2.214,8090,36.64.2.214:8090,Elite,2491,ID,Indonesia,Depok,Telekomunikasi Indonesia,36.64.2.214
