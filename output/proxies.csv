@@ -1,6 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,69,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,179.1.213.232,999,179.1.213.232:999,Elite,1440,CO,Colombia,Pereira,Internexa S.a. E.S.P,179.1.213.233
-http,182.252.89.134,8080,182.252.89.134:8080,Elite,1544,BD,Bangladesh,Dhaka,Agni Systems Limited,182.252.89.130
-http,115.85.88.18,8080,115.85.88.18:8080,Elite,1583,ID,Indonesia,Jakarta,Sudirman Central Business District,115.85.88.18
-http,180.191.229.72,5050,180.191.229.72:5050,Elite,2390,PH,Philippines,Talisay City,Globe Telecom,180.191.229.72
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,48,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,176.111.37.5,39811,176.111.37.5:39811,Elite,553,HK,Hong Kong,Tsim Sha Tsui,Cogento Backbone Limited,176.111.37.5
+http,78.131.59.191,8080,78.131.59.191:8080,Elite,981,HU,Hungary,Budapest,DIGI,78.131.59.191
+http,165.22.99.36,8018,165.22.99.36:8018,Elite,1131,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,165.22.99.36,8017,165.22.99.36:8017,Elite,1132,??,Unknown,-,-,165.22.99.36
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1243,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1566,VN,Vietnam,Dich Vong,INETACADEMY,27.78.113.182
+http,8.219.97.248,80,8.219.97.248:80,Elite,1823,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,110.74.195.34,25,110.74.195.34:25,Elite,2025,KH,Cambodia,Phnom Penh,"EZECOM CO., LTD.",110.74.195.34
+http,191.44.71.42,9999,191.44.71.42:9999,Elite,2131,NL,The Netherlands,Amsterdam,High Speed For Internet Services L.L.C,201.7.31.198
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,2480,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
