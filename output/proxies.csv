@@ -1,23 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,284,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,170.244.91.33,999,170.244.91.33:999,Elite,499,VE,Venezuela,San Francisco de Yare,"WELLCOMM TECNOLOGÍA, C.A.",170.244.91.38
-http,178.104.234.144,8118,178.104.234.144:8118,Elite,608,DE,Germany,Nuremberg,Hetzner Online GmbH,104.28.193.117
-http,177.234.192.66,999,177.234.192.66:999,Elite,759,EC,Ecuador,Vinces,Ufinet Panama S.A.,45.190.87.41
-http,103.161.17.223,23480,103.161.17.223:23480,Elite,1138,VN,Vietnam,Phúc Lai,BKSI,103.161.17.223
-http,180.180.156.111,80,180.180.156.111:80,Elite,1164,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,180.180.156.111
-http,102.38.30.24,8080,102.38.30.24:8080,Elite,1167,LY,Libya,Tripoli,Giga for Telecommunication and Technology Limited,102.38.30.24
-http,202.160.174.83,8080,202.160.174.83:8080,Elite,1217,IN,India,Greater Noida,D2V-RIL,121.241.64.115
-http,115.127.90.227,8080,115.127.90.227:8080,Elite,1251,BD,Bangladesh,Dhaka,BRACNet Limited,115.127.90.225
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1282,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1290,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1300,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1314,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,121.241.64.115,8080,121.241.64.115:8080,Elite,1341,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
-http,103.152.148.29,8080,103.152.148.29:8080,Elite,1343,ID,Indonesia,South Jakarta,PT Satu Nusa Bangsa,149.87.224.29
-http,52.66.75.162,443,52.66.75.162:443,Elite,1352,IN,India,Mumbai,Amazon Technologies Inc.,15.252.164.138
-http,206.135.80.78,999,206.135.80.78:999,Elite,1410,MX,Mexico,Santa Catarina Villanueva,GTT Americas,206.135.80.78
-http,103.82.20.76,8080,103.82.20.76:8080,Elite,1486,VN,Vietnam,Dich Vong,INETACADEMY,115.72.117.172
-http,45.229.17.61,999,45.229.17.61:999,Elite,1684,EC,Ecuador,San Juan,Turbonet S.A.,45.229.17.57
-http,116.80.48.76,6000,116.80.48.76:6000,Elite,2033,JP,Japan,Shinjuku,InfoSphere,116.80.48.76
-http,116.80.45.139,6000,116.80.45.139:6000,Elite,2041,JP,Japan,Shinjuku,InfoSphere,116.80.45.139
-http,164.77.99.83,808,164.77.99.83:808,Elite,2356,CL,Chile,Las Condes,Entel Chile S.A.,164.77.99.82
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,323,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,475,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,1049,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,38.9.2.64,8080,38.9.2.64:8080,Elite,1232,AU,Australia,Melbourne,URL Networks,38.9.2.64
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1499,VN,Vietnam,Dich Vong,INETACADEMY,116.105.162.233
+http,5.83.158.235,8443,5.83.158.235:8443,Elite,1535,DE,Germany,Kirchberg,Tom Gewiese,5.83.158.235
+http,117.203.165.37,8080,117.203.165.37:8080,Elite,1579,IN,India,Tezpur,BSNL Internet,117.203.165.37
+http,102.204.151.218,8080,102.204.151.218:8080,Elite,1947,KE,Kenya,Litein,KONNEKT Smart Life LTD,102.204.151.218
+http,181.67.114.147,999,181.67.114.147:999,Elite,2049,PE,Peru,Sicuani,Telefonica del Peru S.A.A.,181.67.114.147
+http,210.8.69.106,808,210.8.69.106:808,Elite,2096,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.106
+http,45.43.60.220,8080,45.43.60.220:8080,Elite,2150,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
