@@ -1,18 +1,14 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,187.49.178.237,8080,187.49.178.237:8080,Elite,892,??,Unknown,-,-,187.49.178.237
-http,122.54.160.148,8082,122.54.160.148:8082,Elite,995,??,Unknown,-,-,122.54.160.148
-http,222.127.54.16,8080,222.127.54.16:8080,Elite,1102,??,Unknown,-,-,222.127.54.16
-http,180.148.25.78,8080,180.148.25.78:8080,Elite,1182,??,Unknown,-,-,180.148.24.198
-http,182.95.139.60,8080,182.95.139.60:8080,Elite,1302,??,Unknown,-,-,183.87.218.138
-http,103.27.177.186,808,103.27.177.186:808,Elite,1361,??,Unknown,-,-,103.27.177.185
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1380,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1406,??,Unknown,-,-,102.244.78.57
-http,202.160.174.83,8080,202.160.174.83:8080,Elite,1414,??,Unknown,-,-,121.241.64.115
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1421,??,Unknown,-,-,102.244.78.57
-http,121.241.64.115,8080,121.241.64.115:8080,Elite,1514,??,Unknown,-,-,121.241.64.115
-http,154.18.255.147,1111,154.18.255.147:1111,Elite,2086,??,Unknown,-,-,154.18.255.147
-http,180.191.229.193,5050,180.191.229.193:5050,Elite,2097,??,Unknown,-,-,180.191.229.193
-http,79.98.32.72,8080,79.98.32.72:8080,Elite,2139,??,Unknown,-,-,79.98.32.72
-http,1.10.248.249,443,1.10.248.249:443,Elite,2189,??,Unknown,-,-,1.10.248.249
-http,175.142.220.61,8080,175.142.220.61:8080,Elite,2384,??,Unknown,-,-,175.142.220.61
-http,38.7.18.105,999,38.7.18.105:999,Elite,2431,??,Unknown,-,-,38.7.18.105
+http,110.173.190.153,8080,110.173.190.153:8080,Elite,1239,IN,India,Noida,PRIMENET,110.173.190.153
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1284,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,45.198.11.183,9191,45.198.11.183:9191,Elite,1291,ID,Indonesia,Colomadu,PT Jaringan Lintas Artha,103.172.70.153
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,1347,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,121.241.64.115,8080,121.241.64.115:8080,Elite,1397,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
+http,45.180.26.1,999,45.180.26.1:999,Elite,1849,CL,Chile,Nogales,Roberto Mena Oyarzun Comunicaciones Eirl,201.236.21.58
+http,116.80.49.152,6000,116.80.49.152:6000,Elite,2168,JP,Japan,Shinjuku,InfoSphere,116.80.49.152
+http,38.41.0.62,11201,38.41.0.62:11201,Elite,2189,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
+http,186.33.5.13,8080,186.33.5.13:8080,Elite,2213,GT,Guatemala,Guatemala City,Ufinet Panama S.A.,186.33.5.13
+http,103.189.116.20,8080,103.189.116.20:8080,Elite,2298,ID,Indonesia,Purwokerto,PT Callysta Total Solusindo,103.189.116.20
+http,190.61.37.136,999,190.61.37.136:999,Elite,2310,HN,Honduras,La Encarnación,Ufinet Panama S.A.,190.61.37.137
+http,103.68.215.119,8080,103.68.215.119:8080,Elite,2428,ID,Indonesia,Sepatan,PT Media Grasi Internet,103.68.215.119
+http,120.28.82.207,8082,120.28.82.207:8082,Elite,2485,PH,Philippines,Caloocan,Globe Telecom,120.28.82.207
