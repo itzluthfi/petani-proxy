@@ -1,22 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,179.49.115.201,8080,179.49.115.201:8080,Elite,461,HN,Honduras,San Pedro Sula,Asociacion De Servicio De Internet S. De RL.,131.108.232.254
-http,67.180.11.208,80,67.180.11.208:80,Elite,467,US,United States,Vallejo,"Comcast Cable Communications, LLC",67.180.11.208
-http,194.224.186.253,8000,194.224.186.253:8000,Elite,717,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
-http,45.43.60.220,8080,45.43.60.220:8080,Elite,910,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1134,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1147,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1154,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,122.187.52.182,8080,122.187.52.182:8080,Elite,1198,IN,India,New Delhi,BHARTI,122.187.52.182
-http,182.53.202.218,8080,182.53.202.218:8080,Elite,1335,TH,Thailand,Songkhla,TOT Public Company Limited,182.53.202.218
-http,113.53.29.68,80,113.53.29.68:80,Elite,1379,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,113.53.29.68
-http,103.161.130.168,8080,103.161.130.168:8080,Elite,1549,ID,Indonesia,Kresek,PT Jaringan Internet Nusantara,103.161.130.168
-http,182.52.136.68,80,182.52.136.68:80,Elite,1986,TH,Thailand,Bangkok,TOT Public Company Limited,182.52.136.68
-http,103.165.155.210,2016,103.165.155.210:2016,Elite,2027,ID,Indonesia,Pasarkemis,PT Jaringan Keluarga Bersama,103.165.155.112
-http,103.172.71.205,8080,103.172.71.205:8080,Elite,2040,ID,Indonesia,Tangerang,AZNET,103.172.71.205
-http,143.0.203.173,8080,143.0.203.173:8080,Elite,2115,BR,Brazil,Jaci,Genesysnet Provedor De Internet Ltda ME,143.0.203.173
-http,45.227.195.121,8082,45.227.195.121:8082,Elite,2175,BR,Brazil,Chapecó,Mhnet Telecom,45.227.195.121
-http,38.10.107.117,999,38.10.107.117:999,Elite,2187,PE,Peru,Arequipa,MISTICOM,38.10.107.117
-http,153.56.246.175,8080,153.56.246.175:8080,Elite,2188,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,153.56.246.175
-http,191.36.128.66,8080,191.36.128.66:8080,Elite,2319,BR,Brazil,São Paulo,Netfi serviços de comunicações ltda epp,191.36.128.62
-http,59.153.82.236,8080,59.153.82.236:8080,Elite,2325,ID,Indonesia,North Jakarta,ATSINDO,59.153.82.236
-http,188.132.249.148,8080,188.132.249.148:8080,Elite,2471,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,188.132.249.148
+http,185.28.119.138,443,185.28.119.138:443,Elite,142,US,United States,Los Angeles,BlueVPS OU,185.28.119.138
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,804,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1339,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1350,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,122.187.52.182,8080,122.187.52.182:8080,Elite,1368,IN,India,New Delhi,BHARTI,122.187.52.182
+http,103.14.111.188,8080,103.14.111.188:8080,Elite,2049,ID,Indonesia,Jakarta,PT Asia Teknologi Solusi,103.14.111.188
+http,110.173.190.153,8080,110.173.190.153:8080,Elite,2272,IN,India,Noida,PRIMENET,110.173.190.153
+http,194.224.186.252,8000,194.224.186.252:8000,Elite,2375,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
+http,195.62.50.254,8080,195.62.50.254:8080,Elite,2485,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.254
