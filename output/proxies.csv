@@ -1,10 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,185.28.119.138,443,185.28.119.138:443,Elite,142,US,United States,Los Angeles,BlueVPS OU,185.28.119.138
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,804,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1339,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1350,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,122.187.52.182,8080,122.187.52.182:8080,Elite,1368,IN,India,New Delhi,BHARTI,122.187.52.182
-http,103.14.111.188,8080,103.14.111.188:8080,Elite,2049,ID,Indonesia,Jakarta,PT Asia Teknologi Solusi,103.14.111.188
-http,110.173.190.153,8080,110.173.190.153:8080,Elite,2272,IN,India,Noida,PRIMENET,110.173.190.153
-http,194.224.186.252,8000,194.224.186.252:8000,Elite,2375,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
-http,195.62.50.254,8080,195.62.50.254:8080,Elite,2485,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.254
+http,137.175.22.196,1088,137.175.22.196:1088,Elite,436,US,United States,San Jose,PEG TECH INC,137.175.22.196
+http,116.80.45.139,6000,116.80.45.139:6000,Elite,1700,JP,Japan,Shinjuku,InfoSphere,116.80.45.139
+http,116.80.49.78,6000,116.80.49.78:6000,Elite,2021,JP,Japan,Shinjuku,InfoSphere,116.80.49.78
+http,100.6.81.109,8888,100.6.81.109:8888,Elite,2033,US,United States,Bethel Park,Verizon Business,136.176.224.60
+http,116.80.58.42,6000,116.80.58.42:6000,Elite,2041,JP,Japan,Shinjuku,InfoSphere,116.80.58.42
+http,181.188.203.40,999,181.188.203.40:999,Elite,2255,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.42
+http,210.8.69.106,808,210.8.69.106:808,Elite,2281,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.106
+http,125.25.167.187,80,125.25.167.187:80,Elite,2393,TH,Thailand,Bangkok,TOT Public Company Limited,125.25.167.187
+http,213.169.33.8,8001,213.169.33.8:8001,Elite,2427,BG,Bulgaria,Sofia,A1 Bulgaria EAD,213.169.33.7
