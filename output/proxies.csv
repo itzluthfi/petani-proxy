@@ -1,10 +1,38 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,137.175.22.196,1088,137.175.22.196:1088,Elite,436,US,United States,San Jose,PEG TECH INC,137.175.22.196
-http,116.80.45.139,6000,116.80.45.139:6000,Elite,1700,JP,Japan,Shinjuku,InfoSphere,116.80.45.139
-http,116.80.49.78,6000,116.80.49.78:6000,Elite,2021,JP,Japan,Shinjuku,InfoSphere,116.80.49.78
-http,100.6.81.109,8888,100.6.81.109:8888,Elite,2033,US,United States,Bethel Park,Verizon Business,136.176.224.60
-http,116.80.58.42,6000,116.80.58.42:6000,Elite,2041,JP,Japan,Shinjuku,InfoSphere,116.80.58.42
-http,181.188.203.40,999,181.188.203.40:999,Elite,2255,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.42
-http,210.8.69.106,808,210.8.69.106:808,Elite,2281,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.106
-http,125.25.167.187,80,125.25.167.187:80,Elite,2393,TH,Thailand,Bangkok,TOT Public Company Limited,125.25.167.187
-http,213.169.33.8,8001,213.169.33.8:8001,Elite,2427,BG,Bulgaria,Sofia,A1 Bulgaria EAD,213.169.33.7
+http,70.63.90.245,8080,70.63.90.245:8080,Elite,273,US,United States,Wilmington,Spectrum,70.63.90.245
+http,161.22.33.195,999,161.22.33.195:999,Elite,472,VE,Venezuela,Caracas,"THUNDERNET, C.A",161.22.33.195
+http,38.19.43.111,999,38.19.43.111:999,Elite,571,CO,Colombia,Bogotá,Super Redes S.A.S,38.19.43.106
+http,78.134.20.48,8080,78.134.20.48:8080,Elite,688,IT,Italy,Campalto,NGI,78.134.20.48
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,798,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,100.6.81.109,8888,100.6.81.109:8888,Elite,823,US,United States,Bethel Park,Verizon Business,136.176.224.248
+http,190.119.81.43,999,190.119.81.43:999,Elite,960,PE,Peru,Chao,America Movil Peru S.A.C.,190.119.81.43
+http,195.62.50.201,8080,195.62.50.201:8080,Elite,1049,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.201
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1121,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,187.243.251.66,999,187.243.251.66:999,Elite,1122,MX,Mexico,Ahome,"Mega Cable, S.A. de C.V.",187.243.251.66
+http,92.240.243.117,81,92.240.243.117:81,Elite,1125,KZ,Kazakhstan,Almaty,Kazakhstan Network Communication LLP,82.115.62.140
+http,165.99.95.3,8080,165.99.95.3:8080,Elite,1137,ID,Indonesia,Cicurug,PT Timeless Network Group,165.99.95.11
+http,101.255.107.121,1111,101.255.107.121:1111,Elite,1177,ID,Indonesia,West Jakarta,PT Remala Abadi,101.255.107.122
+http,182.52.113.84,443,182.52.113.84:443,Elite,1202,TH,Thailand,Bangkok,TOT Public Company Limited,182.52.113.84
+http,1.20.101.23,443,1.20.101.23:443,Elite,1238,TH,Thailand,Phibun Mangsahan,TOT Public Company Limited,1.20.101.23
+http,94.20.247.34,8080,94.20.247.34:8080,Elite,1256,AZ,Azerbaijan,Baku,Delta Telecom,94.20.247.34
+http,103.51.21.138,83,103.51.21.138:83,Elite,1272,IN,India,Raipur,Foxtel Telecommunications Pvt. Ltd.,103.51.20.18
+http,119.93.158.162,9090,119.93.158.162:9090,Elite,1286,PH,Philippines,Caloocan,Philippine Long Distance Telephone Co.,119.93.158.162
+http,113.160.155.121,19132,113.160.155.121:19132,Elite,1374,VN,Vietnam,Hanoi,VietNam Post and Telecom Corporation,14.226.119.119
+http,103.244.39.168,8080,103.244.39.168:8080,Elite,1383,ID,Indonesia,Gubengairlangga,PT. Cross Network Indonesia,103.244.39.168
+http,103.144.102.82,8080,103.144.102.82:8080,Elite,1534,ID,Indonesia,Jatiwangi,PANDAWANET,103.144.102.77
+http,153.56.246.99,8080,153.56.246.99:8080,Elite,1627,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,153.56.246.99
+http,163.223.79.65,7777,163.223.79.65:7777,Elite,1664,ID,Indonesia,Mojoagung,PT Big Network Indonesia,163.223.79.65
+http,179.1.203.98,999,179.1.203.98:999,Elite,1694,CO,Colombia,Bogotá,Internexa S.a. E.S.P,179.1.203.98
+http,116.80.76.196,6000,116.80.76.196:6000,Elite,1754,JP,Japan,Shinjuku,InfoSphere,116.80.76.196
+http,116.80.82.19,6000,116.80.82.19:6000,Elite,1760,JP,Japan,Shinjuku,InfoSphere,116.80.82.19
+http,181.119.67.133,999,181.119.67.133:999,Elite,1770,CO,Colombia,Florida,IFX Networks Argentina S.R.L,181.119.67.133
+http,38.7.17.83,999,38.7.17.83:999,Elite,1785,MX,Mexico,Zacapu,Internet Telefonia Y TV De Michoacan SA De CV,38.7.17.83
+http,193.33.157.149,8085,193.33.157.149:8085,Elite,2001,SY,Syria,Aleppo,High Speed For Internet Services L.L.C,79.98.32.149
+http,163.52.229.105,7777,163.52.229.105:7777,Elite,2160,ID,Indonesia,Karanganyar,PT Cantika Data Prima,163.52.229.105
+http,38.7.18.119,999,38.7.18.119:999,Elite,2196,MX,Mexico,Poturo,Internet Telefonia Y TV De Michoacan SA De CV,38.7.18.119
+http,103.227.187.19,6090,103.227.187.19:6090,Elite,2254,ID,Indonesia,Wirodayan,PT Master Star Network,103.227.187.19
+http,110.164.175.110,8080,110.164.175.110:8080,Elite,2274,TH,Thailand,Phaya Thai,Advanced Wireless Network Company Limited,49.48.96.183
+http,85.208.200.185,8081,85.208.200.185:8081,Elite,2287,IT,Italy,Milan,HAL Service SpA,195.36.17.31
+http,148.224.87.68,999,148.224.87.68:999,Elite,2306,MX,Mexico,Mexico City,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",148.224.87.68
+http,103.129.214.52,8080,103.129.214.52:8080,Elite,2346,BD,Bangladesh,Jirāba,Speed,103.129.215.225
+http,138.186.201.77,8082,138.186.201.77:8082,Elite,2411,MX,Mexico,Piedras Negras,Administradora de Servicios de Internet Sandur S.A. de C.V.,201.174.248.210
